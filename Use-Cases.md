@@ -2,9 +2,11 @@
 1. Log in scenario          
    
    U: User
-   S: System
+   S: System   
+
    
-Main:
+Main:  
+
    Step(1) S: Showing startup screen and prompt the user to enter their email address  
 
    Step(2) U: Enter email address  
@@ -16,7 +18,8 @@ Main:
 
 Extensions:  
 
-   Step(3a) [email address not valid]  
+   Step(3a) [email address not valid]    
+
 
             S: Display message and reject login  
 
