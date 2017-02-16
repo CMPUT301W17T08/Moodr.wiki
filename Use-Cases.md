@@ -1,32 +1,27 @@
-### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### 
-1. Log in scenario          
-   
-   U: User  
+### Sign up, in and out  
 
-   S: System   
+* 01.01 Sign up  
 
-   
-Main:  
+* 01.02 Log in  
 
-   Step(1) S: Showing startup screen and prompt the user to enter their email address  
-
-   Step(2) U: Enter email address  
-
-   Step(3) S: Validates email address  
-
-   Step(4) U: Allows access to account  
-
-
-Extensions:  
-
-   Step(3a) [email address not valid]    
-
-
-            S: Display message and reject login  
-
-               Ask user re-enter the email address or sign up    
+* 01.03 Log out    
   
-### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### ### 
+
+###Mood and Location  
+  
+  
+* 02.01 Add Mood  
+
+* 02.02 Delete Mood  
+
+* 02.03 Edit Mood  
+
+* 02.04 Add location  
+
+* 02.05 Edit location    
+  
+### Follower and Followee  
+
 
 
 
