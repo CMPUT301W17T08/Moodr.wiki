@@ -32,7 +32,43 @@
   
 ### Maps  
 * 04.01 View maps  
-* 04.02 Get/Refresh real-time location  
+* 04.02 Get/Refresh real-time location    
+  
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+###  01.01    Sign up
+| Name  | Sign Up Activity|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to create an account  |
+| Trigger  | Click on the sign up bottom  |
+| Pre-condition  | Must have an email  |
+| Post-condition  | Account created |
+| Basic Flow  | Content Cell  |
+| Exceptions  | User name exists, cannot generate duplicates  |
+| Related Use Cases  |   |  
+<br>
+###  01.02    Log in
+| Name  | Sign Up Activity|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to create an account  |
+| Trigger  | Click on the sign up bottom  |
+| Pre-condition  | Must have an email  |
+| Post-condition  | Account created |
+| Basic Flow  | Content Cell  |
+| Exceptions  | User name exists, cannot generate duplicates  |
+| Related Use Cases  |   | 
+
+
   
 
 
