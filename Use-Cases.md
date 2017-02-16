@@ -1,3 +1,5 @@
+
+***
 ### Sign up, in and out  
 
 * 01.01 Sign up  
@@ -20,7 +22,18 @@
 
 * 02.05 Edit location    
   
-### Follower and Followee  
+### Follower and Followee    
+
+* 03.01 Follow  
+* 03.02 Accept  
+* 03.03 Decline  
+* 03.04 View Follower list  
+* 03.05 View Followee list  
+  
+### Maps  
+* 04.01 View maps  
+* 04.02 Get/Refresh real-time location  
+  
 
 
 
