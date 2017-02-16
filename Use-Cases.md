@@ -56,7 +56,20 @@
 | Exceptions  | User name exists, cannot generate duplicates  |
 | Related Use Cases  |   |  
 <br>
-###  01.02    Log in
+###  01.02    Log In
+| Name  | Log In Activity|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to log in  |
+| Trigger  | Click on the Login bottom  |
+| Pre-condition  | Must have an account  |
+| Post-condition  | Enter the app -> to the Home page |
+| Basic Flow  | Content Cell  |
+| Exceptions  | Username not exist, cannot validate  |
+| Related Use Cases  |   | 
+
+<br>
+###  01.01    Sign up
 | Name  | Sign Up Activity|
 | ------------- | ------------- |
 | Primary Actor  | User  |
@@ -66,8 +79,19 @@
 | Post-condition  | Account created |
 | Basic Flow  | Content Cell  |
 | Exceptions  | User name exists, cannot generate duplicates  |
+| Related Use Cases  |   |  
+<br>
+###  01.02    Log In
+| Name  | Log In Activity|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to log in  |
+| Trigger  | Click on the Login bottom  |
+| Pre-condition  | Must have an account  |
+| Post-condition  | Enter the app -> to the Home page |
+| Basic Flow  | Content Cell  |
+| Exceptions  | Username not exist, cannot validate  |
 | Related Use Cases  |   | 
-
 
   
 
