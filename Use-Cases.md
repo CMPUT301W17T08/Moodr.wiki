@@ -56,7 +56,7 @@
 | Trigger  | Click on the sign up bottom  |
 | Pre-condition  | Must have an email  |
 | Post-condition  | Account created |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User enters unique username<br>2. User clicks signup button<br>3. User taken directly to homepage with new profile |
 | Exceptions  | User name exists, cannot generate duplicates  |
 | Related Use Cases  |   |  
 <br>
@@ -68,7 +68,7 @@
 | Trigger  | Click on the Login bottom  |
 | Pre-condition  | Must have an account  |
 | Post-condition  | Enter the app -> to the Home page |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User enters their unique username<br>2. User presses login button<br>3. User is taken to their profile page  |
 | Exceptions  | Username not exist, cannot validate  |
 | Related Use Cases  |   | 
 
@@ -81,7 +81,7 @@
 | Trigger  | Click on the log out bottom  |
 | Pre-condition  | Must successfully login |
 | Post-condition  | Account log out |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User clicks logout button<br>2. App is taken back to login page |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
@@ -93,8 +93,8 @@
 | Trigger  | Click on the Add Mood bottom  |
 | Pre-condition  | User successfully login  |
 | Post-condition  | New mood event shows up on the top of the moods' list |
-| Basic Flow  | Content Cell  |
-| Exceptions  | Internet connection error  |
+| Basic Flow  | 1. User presses "Add Mood" button<br>2. User is taken to the add mood event<br>3. User selects mood drop-down and picks preselected moods<br>4. User selects Trigger textView and enters their text<br>5. User selects social situation drop-down and selects preselected situations<br>6. User chooses to enter picture for their mood<br>7. User chooses to add their current location<br>8. User presses checkmark at top of page<br>9. App takes user back to homepage    |
+| Exceptions  | Internet connection error<br>Geolocation is off  |
 | Related Use Cases  |   | 
 
 <br>
