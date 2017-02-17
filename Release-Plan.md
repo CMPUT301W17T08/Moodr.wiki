@@ -60,3 +60,10 @@ Not implemented
 ### Offline Mode  
 * 05.01 Offline behaviour  
 Not implemented
+
+
+***
+
+## Functions Available to Users
+
+***
