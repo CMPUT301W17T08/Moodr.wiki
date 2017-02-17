@@ -35,6 +35,8 @@
 
 * 04.03 Edit location  
  
+### Offline Mode  
+* 05.01 Offline behaviour
    
  
   
