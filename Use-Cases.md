@@ -31,11 +31,11 @@
 ### Maps  
 * 04.01 View maps         
 
-* 04.02 Add location    
+* 04.02 Add/Refresh real-time location    
 
 * 04.03 Edit location  
  
-* 04.04 Get/Refresh real-time location    
+   
  
   
 <br>
@@ -168,7 +168,7 @@
 | Related Use Cases  |   |  
 <br>
 <br>
-###  03.03    View follower list
+###  03.04    View follower list
 | Name  | View follower list Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
@@ -181,7 +181,7 @@
 | Related Use Cases  |   |  
 <br>
 <br>
-###  03.04    View followee list
+###  03.05    View followee list
 | Name  | View followee list Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
@@ -206,4 +206,29 @@
 | Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
 | Related Use Cases  |   |  
 <br>
-
+<br>
+###  04.02    Add/Refresh real-time location
+| Name  | Add/Refresh real-time location Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | 1.Allow users to stick location with their mood<br> 2.Allow users to relocate for more accurate location |
+| Trigger  | Click on the locate bottom on the add mood page |
+| Pre-condition  | Starting add mood event  |
+| Post-condition  | Location successfully stick with the mood |
+| Basic Flow  | Content Cell  |
+| Exceptions  | GPS signal not found  |
+| Related Use Cases  |   |  
+<br>
+<br>
+###  04.03    Edit location
+| Name  | Edit location Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow users to edit the location of their mood |
+| Trigger  | Click on the edit bottom on the selected mood |
+| Pre-condition  | Starting edit mood event  |
+| Post-condition  | Location successfully change |
+| Basic Flow  | Content Cell  |
+| Exceptions  | GPS signal not found  |
+| Related Use Cases  |   |  
+<br>
