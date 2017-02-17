@@ -139,6 +139,58 @@
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
+<br>
 
+###  03.02    Accept
+| Name  | Accept Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow one user to accept follow request from other users |
+| Trigger  | Click on the accept bottom on the request page |
+| Pre-condition  | Must receive request from other user  |
+| Post-condition  | Sender successfully follow receiver |
+| Basic Flow  | Content Cell  |
+| Exceptions  | Internet connection error  |
+| Related Use Cases  |   |  
+<br>
+<br>
 
+###  03.03    Decline
+| Name  | Decline Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow one user to decline follow request from other users |
+| Trigger  | Click on the decline bottom on the request page |
+| Pre-condition  | Must receive request from other user  |
+| Post-condition  | None |
+| Basic Flow  | Content Cell  |
+| Exceptions  | Internet connection error  |
+| Related Use Cases  |   |  
+<br>
+<br>
+###  03.03    View follower list
+| Name  | View follower list Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to view their follower |
+| Trigger  | Click on the follower bottom on the profile page |
+| Pre-condition  | ???  |
+| Post-condition  | Follower list shows up |
+| Basic Flow  | Content Cell  |
+| Exceptions  | No follower  |
+| Related Use Cases  |   |  
+<br>
+<br>
+###  03.04    View followee list
+| Name  | View followee list Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to view their followee |
+| Trigger  | Click on the followee bottom on the profile page |
+| Pre-condition  | ???  |
+| Post-condition  | Followee list shows up |
+| Basic Flow  | Content Cell  |
+| Exceptions  | No followee  |
+| Related Use Cases  |   |  
+<br>
 
