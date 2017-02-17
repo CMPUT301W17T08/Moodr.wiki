@@ -64,6 +64,10 @@ Not implemented
 
 ***
 
-## Functions Available to Users
+## User Functions Availability
 
 ***
+
+### Available
+
+### Unavailable
