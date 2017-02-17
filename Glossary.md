@@ -30,3 +30,7 @@
 
 
 **External Reference**
+Libraries: 
+Elastic Search, Google Map, GPS, Gallery, Camera  
+Related products:
+https://play.google.com/store/apps/details?id=com.calea.echo&hl=en
