@@ -15,6 +15,9 @@ Fully implemented
 * 01.03 Log out  
 Not implemented 
 
+* 01.04 Find Username  
+Not implemented 
+
 
 ###Mood 
   
