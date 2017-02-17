@@ -14,6 +14,9 @@
 | Location | Optional Location for mood, default current GPS location, can be edited. |
 | Mood History | A list of all the moods of the user, sorted most recent first |
 | Menu | A menu with the following options : home, find friends, following, request, near me, and logout. |
+| Home | An activity that shows user's mood history and option to add new mood and option to filter moods. |
+| Find friends | An activity allows user to search for other users for the purpose of requesting a follow relationship. |
+| Near me | An activity displaying a map and most recent moods of all users that are within 5km. |
 | Map | Google Map used in following use cases : near me, mood history map, following list map |
 | Mood Events| Multiple moods |
 | Follow | A relationship between user A and user B. When A is following B, A may see all of B's mood history. |
@@ -22,8 +25,8 @@
 | Decline | An action may be taken by a user after receiving a request to deny follow relationship. |
 | Following list | A list of users you are following |
 | Followed list | A list of users who are following you |
-| Offline mode | Allows user to create new mood and access saved mood history when there is no internet connection | | 
+| Offline mode | Allows user to create new mood and access saved mood history when there is no internet connection | 
+| Logout| Terminates current username, returns user to login page, and allows user to login with a different(or same) username. | |
 
-|
 
 **External Reference**
