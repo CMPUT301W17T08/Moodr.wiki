@@ -10,13 +10,13 @@
 | Emotional state | User expresses their feeling. There are 8 emotional states and 8 colors to represent them : ANGER:red, CONFUSION:purple, DIGUST:bright green, FEAR:maroon, HAPPY:yellow, SADNESS:blue, SHAME:pink, SURPRISE:yellow. |
 | Trigger | Textual explanation for the mood, less than 20 characters|
 | Social situation | User's social situation for the mood : alone, with one other person, with two to several people, or with a crowd |
-| Photo | |
-| Location | |
-| Mood History | |
-| Menu | |
-| Map | |
-| Mood Events| |
-| Follow | |
+| Photo | Graphical explanation for mood, can be from local file or use camera to take a new photo, maximum size 65536 bytes. |
+| Location | Optional Location for mood, default current GPS location, can be edited. |
+| Mood History | A list of all the moods of the user, sorted most recent first |
+| Menu | A menu with the following options : home, find friends, following, request, near me, and logout. |
+| Map | Google Map used in following use cases : near me, mood history map, following list map |
+| Mood Events| Multiple moods |
+| Follow | A relationship between user A and user B. When A is following B, A may see all of B|
 | Accept | |
 | Decline | |
 | Following list | |
