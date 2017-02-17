@@ -193,4 +193,17 @@
 | Exceptions  | No followee  |
 | Related Use Cases  |   |  
 <br>
+<br>
+###  04.01    View Map
+| Name  | View Map Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to see surrounding people's mood |
+| Trigger  | Click on the map bottom on the Home page |
+| Pre-condition  | ???  |
+| Post-condition  | Map shows up |
+| Basic Flow  | Content Cell  |
+| Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
+| Related Use Cases  |   |  
+<br>
 
