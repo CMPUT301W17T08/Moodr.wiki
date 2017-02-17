@@ -1,10 +1,10 @@
 <br>
-**Version 0.1 Half-way Prototype** by 2017-03-13 16:00
+##Version 0.1 Half-way Prototype by 2017-03-13 16:00
 
-## Use Cases Implementation
+### Use Cases Implementation
 
 ***
-### Sign up, in and out  
+**Sign up, in and out** 
 
 * 01.01 Sign up  
 Fully implemented
@@ -19,7 +19,7 @@ Not implemented
 Not implemented
 
 
-###Mood 
+**Mood **
   
   
 * 02.01 Add Mood  
@@ -36,7 +36,7 @@ Not implemented
 
  
   
-### Follower and Followee    
+**Follower and Followee  **  
 
 * 03.01 Follow  
 Not implemented
@@ -52,8 +52,8 @@ Not implemented
 
 * 03.05 View Followee list  
 Not implemented
-  
-### Maps  
+
+**Maps  **
 * 04.01 View maps  
 Fully implemented       
 
@@ -63,18 +63,18 @@ Not implemented
 * 04.03 Edit location  
 Not implemented
  
-### Offline Mode  
+**Offline Mode**  
 * 05.01 Offline behaviour  
 Not implemented
 
 
 ***
 
-## User Functions Availability
+### User Functions Availability
 
 ***
 
-### Available
+**Available**
 * Sign up with a unique _username_.
 * Sign in with _username_.
 * Create a new _mood_.
@@ -86,7 +86,7 @@ Not implemented
 * Open _menu_.
 * Open and view _map_.
 
-### Unavailable  
+**Unavailable  **
 * Retrieve an existing _username_.
 * Log out
 * Filter _mood history_ to show _mood events_ occurred in the most recent week.
