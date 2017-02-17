@@ -1,6 +1,6 @@
 ---   
 * Storyboard  
-![Story board](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/mockup%26storyboard/StoryBoard/Rough_MoodrSB.png)
+![Story board](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/mockup%26storyboard/StoryBoard/Moodr_Storyboard.png)
 
 
 ---
