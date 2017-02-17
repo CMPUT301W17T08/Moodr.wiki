@@ -1,6 +1,5 @@
 <br>
 **Special Terminology**
+| Name | Definition |
 
 **External Reference**
-|sdfsdf|sdfsdfsdf|
-------------------
