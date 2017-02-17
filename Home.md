@@ -1,4 +1,6 @@
-Welcome to the Moodr wiki!
+Welcome to the Moodr wiki!  
+  
+[App description]
 
 
 
