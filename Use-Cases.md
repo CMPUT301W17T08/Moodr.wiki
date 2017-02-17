@@ -121,7 +121,7 @@
 | Post-condition  | Selected mood deleted |
 | Basic Flow  | 1. User clicks on a mood<br>2. User clicks on delete button<br>3. User is prompted if they are sure they want to delete<br>4. If yes is selected, mood is deleted  |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   |  
+| 02.01  |   |  
 <br>
 ###  02.03    Edit Mood
 | Name  | Edit Mood Event|
