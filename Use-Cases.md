@@ -236,14 +236,14 @@
 <br>
 <br>
 ###  05.01    Offline Mode
-| Name  | Edit location Event|
+| Name  | Offline Behaviour Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal  | Allow users to edit the location of their mood |
-| Trigger  | Click on the edit bottom on the selected mood |
-| Pre-condition  | Starting edit mood event  |
+| Goal  | Allow users to using the app offine |
+| Trigger  | Click on the offline mode bottom  |
+| Pre-condition  | User successfully login  |
 | Post-condition  | Location successfully change |
 | Basic Flow  | Content Cell  |
-| Exceptions  | GPS signal not found  |
+| Exceptions  | ??? |
 | Related Use Cases  |   |  
 <br>
