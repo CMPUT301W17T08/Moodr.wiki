@@ -34,12 +34,16 @@ Partially implemented, [edit location] will not be implemented
 
 * 03.01 Follow  
 Not implemented
+
 * 03.02 Accept  
 Not implemented
+
 * 03.03 Decline  
 Not implemented
+
 * 03.04 View Follower list  
 Not implemented
+
 * 03.05 View Followee list  
 Not implemented
   
