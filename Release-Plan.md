@@ -26,7 +26,7 @@ Fully implemented with [add photo] and [add location] implemented
 Fully implemented
 
 * 02.03 Edit Mood  
-Partially implemented, [edit location] will not be implemented  
+Fully implemented
 
  
   
@@ -74,9 +74,25 @@ Not implemented
 * Create a new _mood_.
 * Set _date_, _emotional state_, _trigger_, _social situation_, _photo_, and _location_.
 * Add the _mood_ to _mood history_.
-* Edit _date_, _emotional state_, _trigger_, _social situation_, and _photo_ for existing _mood_ in _mood history_.
+* View my _mood history_ sorted by chronological order.
+* Edit _date_, _emotional state_, _trigger_, _social situation_, _photo_, and _location_ for existing _mood_ in _mood history_.
 * Delete a _mood_ in _mood history_.
 * Open _menu_.
 * Open and view _map_.
 
-### Unavailable
+### Unavailable  
+* Log out
+* Filter _mood history_ to show _mood events_ occurred in the most recent week.
+* Filter _mood history_ to show _mood events_ with a particular _emotional state_.
+* Filter _mood history_ to show _mood events_ with _trigger_ containing a given word.
+* _Follow_ another participant.
+* _Accept_ the _follow request_ of another participant.
+* _Decline_ the _follow request_ of another participant.
+* View the _mood events_ of the participants I am accepted to follow.
+* Filter _following list_ to show _mood events_ occurred in the most recent week.
+* Filter _following list_ to show _mood events_ with a particular _emotional state_.
+* Filter _following list_ to show _mood events_ with _trigger_ containing a given word.
+* Display _mood events_ on _map_ based on filtered _mood history list_.
+* Display _mood events_ on _map_ based on filtered _mood following list_.
+* Display most recent _mood events_ of every participant (with _emotional state_) with events within 5km.
+* _Offline mode_.
