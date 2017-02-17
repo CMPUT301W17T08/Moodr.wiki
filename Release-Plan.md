@@ -15,9 +15,6 @@ Fully implemented
 * 01.03 Log out  
 Not implemented 
 
-* 01.04 Find Username  
-Not implemented 
-
 
 ###Mood 
   
@@ -72,5 +69,10 @@ Not implemented
 ***
 
 ### Available
-
+* Sign up with a unique _username_.
+* Sign in with _username_.
+* Create a new _mood_.
+* Set _date_, _emotional state_, _trigger_, _social situation_, _photo_, and _location_.
+* Add the _mood_ to _mood history_.
+* Edit _date_, _emotional state_, _trigger_, _social situation_, and _photo_ for existing _mood_ in _mood history_.
 ### Unavailable
