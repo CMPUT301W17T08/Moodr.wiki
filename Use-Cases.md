@@ -226,7 +226,7 @@
 | Trigger  | Click on the locate button on the add mood page |
 | Pre-condition  | Starting add mood event  |
 | Post-condition  | Location successfully stick with the mood |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User clicks on add mood<br>2. User confirms if location is okay  |
 | Exceptions  | GPS signal not found  |
 | Related Use Cases  |   |  
 <br>
@@ -252,7 +252,7 @@
 | Trigger  | Click on the edit button on the selected mood |
 | Pre-condition  | Starting edit mood event  |
 | Post-condition  | Location successfully change |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User clicks on edit button<br>2. User changes location manually because no internet connection  |
 | Exceptions  | GPS signal not found  |
 | Related Use Cases  |   |  
 <br>
