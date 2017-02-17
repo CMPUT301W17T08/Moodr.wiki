@@ -96,3 +96,6 @@ Not implemented
 * Display _mood events_ on _map_ based on filtered _mood following list_.
 * Display most recent _mood events_ of every participant (with _emotional state_) with events within 5km.
 * _Offline mode_.
+
+<br>
+<a href='#top'>Back to Top</a>
