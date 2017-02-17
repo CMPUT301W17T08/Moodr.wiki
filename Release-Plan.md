@@ -7,12 +7,13 @@
 ### Sign up, in and out  
 
 * 01.01 Sign up  
-fully implemented
+Fully implemented
 
 * 01.02 Log in  
+Fully implemented
+* 01.03 Log out 
+Not implemented 
 
-* 01.03 Log out    
-  
 
 ###Mood 
   
