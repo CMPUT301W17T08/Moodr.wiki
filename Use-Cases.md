@@ -204,8 +204,7 @@
 | Trigger  | Click on the map bottom on the Home page |
 | Pre-condition  | ???  |
 | Post-condition  | Map shows up |
-| Basic Flow  | 1. User presses "map view" button<br>2. User is shown map with other user's moods within
-5km  |
+| Basic Flow  | 1. User presses "map view" button<br>2. User is shown map with other user's moods within 5km  |
 | Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
 | Related Use Cases  |   |  
 <br>
@@ -231,8 +230,7 @@
 | Trigger  | Click on the edit bottom on the selected mood |
 | Pre-condition  | Starting edit mood event  |
 | Post-condition  | Location successfully change |
-| Basic Flow  | 1. User presses a mood and edits it<br>2. User presses the location and changes to 
-new location  |
+| Basic Flow  | 1. User presses a mood and edits it<br>2. User presses the location and changes to new location  |
 | Exceptions  | GPS signal not found  |
 | Related Use Cases  |   |  
 <br>
