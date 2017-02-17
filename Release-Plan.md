@@ -75,4 +75,8 @@ Not implemented
 * Set _date_, _emotional state_, _trigger_, _social situation_, _photo_, and _location_.
 * Add the _mood_ to _mood history_.
 * Edit _date_, _emotional state_, _trigger_, _social situation_, and _photo_ for existing _mood_ in _mood history_.
+* Delete a _mood_ in _mood history_.
+* Open _menu_.
+* Open and view _map_.
+
 ### Unavailable
