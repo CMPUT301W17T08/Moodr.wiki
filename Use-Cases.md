@@ -138,6 +138,24 @@
 
 <br>
 
+<br>
+###  02.04    Mood Filter
+| Name  | Mood Filter Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to filter mood history  |
+| Trigger  | Click on filer button at the top right corner of the app  |
+| Pre-condition  | None  |
+| Post-condition  | Screen refreshed and shows filtered results |
+| Basic Flow  | 1. User click on the filter button <br>2. App shows a drop down list let user <br>3. User enters the info they wish to change  |
+| Exceptions  | Internet connection error  |
+| Related Use Cases  |   | 
+
+  
+
+<br>
+
+
 ###  03.01    Follow
 | Name  | Follow Event|
 | ------------- | ------------- |
