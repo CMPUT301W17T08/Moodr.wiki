@@ -18,9 +18,7 @@
 
 * 02.03 Edit Mood  
 
-* 02.04 Add location  
-
-* 02.05 Edit location    
+ 
   
 ### Follower and Followee    
 
@@ -31,8 +29,14 @@
 * 03.05 View Followee list  
   
 ### Maps  
-* 04.01 View maps  
-* 04.02 Get/Refresh real-time location    
+* 04.01 View maps         
+
+* 04.02 Add location    
+
+* 04.03 Edit location  
+ 
+* 04.04 Get/Refresh real-time location    
+ 
   
 <br>
 <br>
