@@ -9,7 +9,7 @@
 * 01.03 Log out    
   
 
-###Mood and Location  
+###Mood 
   
   
 * 02.01 Add Mood  
