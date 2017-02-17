@@ -16,13 +16,13 @@
 | Menu | A menu with the following options : home, find friends, following, request, near me, and logout. |
 | Map | Google Map used in following use cases : near me, mood history map, following list map |
 | Mood Events| Multiple moods |
-| Follow | A relationship between user A and user B. When A is following B, A may see all of B|
-| Accept | |
-| Decline | |
-| Following list | |
-| Offline mode | |
-
-| 
+| Follow | A relationship between user A and user B. When A is following B, A may see all of B's mood history. |
+| Request | An action to initiate a follow relationship. |
+| Accept | An action may be taken by a user after receiving a request to grant follow relationship. |
+| Decline | An action may be taken by a user after receiving a request to deny follow relationship. |
+| Following list | A list of users you are following |
+| Followed list | A list of users who are following you |
+| Offline mode | Allows user to create new mood and access saved mood history when there is no internet connection | | 
 
 |
 
