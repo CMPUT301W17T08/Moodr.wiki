@@ -1,7 +1,7 @@
 <br>
 **Version 0.1 Half-way Prototype**
 
-
+## Use Cases 
 
 ***
 ### Sign up, in and out  
