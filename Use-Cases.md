@@ -57,7 +57,7 @@
 | Post-condition  | Account created |
 | Basic Flow  | 1. User enters unique username<br>2. User clicks signup button<br>3. User taken directly to homepage with new profile |
 | Exceptions  | User name exists, cannot generate duplicates  |
-| Related Use Cases  |   |  
+| Related Use Cases  | 01.04  |  
 <br>
 ###  01.02    Log In
 | Name  | Log In Event|
@@ -69,7 +69,7 @@
 | Post-condition  | Enter the app -> to the Home page |
 | Basic Flow  | 1. User enters their unique username<br>2. User presses login button<br>3. User is taken to their profile page  |
 | Exceptions  | Username not exist, cannot validate  |
-| Related Use Cases  |   | 
+| Related Use Cases  | 01.03  | 
 
 <br>
 ###  01.03    Log Out
@@ -82,7 +82,7 @@
 | Post-condition  | Account log out |
 | Basic Flow  | 1. User clicks logout button<br>2. App is taken back to login page |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   |  
+| Related Use Cases  |  01.02 |  
 <br>  
 ###  01.04    Find Username
 | Name  | Find Username Event|
@@ -94,7 +94,7 @@
 | Post-condition  | Username being sent to user's email |
 | Basic Flow  | 1. User clicks forgot username button<br>2. App show up a subscreen to prompt user enter email address |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   |  
+| Related Use Cases  | 01.01  |  
 <br>
 
 ###  02.01    Add Mood
@@ -107,7 +107,7 @@
 | Post-condition  | New mood event shows up on the top of the moods' list |
 | Basic Flow  | 1. User presses "Add Mood" button<br>2. User is taken to the add mood event<br>3. User selects mood drop-down and picks preselected moods<br>4. User selects Trigger textView and enters their text<br>5. User selects social situation drop-down and selects preselected situations<br>6. User chooses to enter picture for their mood<br>7. User chooses to add their current location<br>8. User presses checkmark at top of page<br>9. App takes user back to homepage    |
 | Exceptions  | Internet connection error<br>Geolocation is off  |
-| Related Use Cases  |   | 
+| Related Use Cases  |  02.03 & 02.04 | 
 
 <br>
 
@@ -133,7 +133,7 @@
 | Post-condition  | Selected mood edited |
 | Basic Flow  | 1. User long presses the mood they wish to view<br>2. User presses edit button<br>3. User enters the info they wish to change  |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   | 
+| Related Use Cases  | 02.01 & 02.04  | 
 
   
 
@@ -150,7 +150,7 @@
 | Post-condition  | Screen refreshed and shows filtered results |
 | Basic Flow  | 1. User click on the filter button <br>2. App shows a drop down list let user to choose from different filter methods <br>3. User click on one of the option  |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   | 
+| Related Use Cases  |  02.01 & 02.03 | 
 
   
 
@@ -167,7 +167,7 @@
 | Post-condition  | Request sent to selected user |
 | Basic Flow  | 1. User goes to another user's profile page<br>2. User clicks the follow button<br>3. User must wait until followed user accepts follow request<br>4. After accepted, user now receives followed user's moods  |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   |  
+| Related Use Cases  | 03.02 & 03.03 |  
 <br>
 <br>
 
@@ -181,7 +181,7 @@
 | Post-condition  | Sender successfully follow receiver |
 | Basic Flow  | 1. Another user requests to follow<br> 2. After accepting, following user receives user's mood updates  |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   |  
+| Related Use Cases  |  03.01 |  
 <br>
 <br>
 
@@ -195,7 +195,7 @@
 | Post-condition  | None |
 | Basic Flow  | 1. Another user requests to follow<br>2. After declining, nothing happens, user who tried to follow does not receive user's moods.
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |   |  
+| Related Use Cases  | 03.01  |  
 <br>
 <br>
 ###  03.04    View follower list
@@ -204,11 +204,11 @@
 | Primary Actor  | User  |
 | Goal  | Allow user to view their follower |
 | Trigger  | Click on the follower button on the profile page |
-| Pre-condition  | ???  |
+| Pre-condition  | None  |
 | Post-condition  | Follower list shows up |
 | Basic Flow  | 1. User presses follower button on main page<br>2. User can view list of all followers  |
 | Exceptions  | No follower  |
-| Related Use Cases  |   |  
+| Related Use Cases  | 03.01  |  
 <br>
 <br>
 ###  03.05    View followee list
@@ -217,11 +217,11 @@
 | Primary Actor  | User  |
 | Goal  | Allow user to view their followee |
 | Trigger  | Click on the followee button on the profile page |
-| Pre-condition  | ???  |
+| Pre-condition  | None  |
 | Post-condition  | Followee list shows up |
 | Basic Flow  | 1. User presses followee button on main page<br>2. User can view list of all followee |
 | Exceptions  | No followee  |
-| Related Use Cases  |   |  
+| Related Use Cases  |  03.01 |  
 <br>
 <br>
 ###  04.01    View Map
@@ -234,7 +234,7 @@
 | Post-condition  | Map shows up |
 | Basic Flow  | 1. User presses "map view" button<br>2. User is shown map with other user's moods within 5km  |
 | Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
-| Related Use Cases  |   |  
+| Related Use Cases  | 04.02 & 04.03  |  
 <br>
 <br>
 ###  04.02    Add/Refresh real-time location
@@ -247,7 +247,7 @@
 | Post-condition  | Location successfully stick with the mood |
 | Basic Flow  | 1. User clicks on add mood<br>2. User confirms if location is okay  |
 | Exceptions  | GPS signal not found  |
-| Related Use Cases  |   |  
+| Related Use Cases  | 04.01 & 04.03  |  
 <br>
 <br>
 ###  04.03    Edit location
@@ -260,7 +260,7 @@
 | Post-condition  | Location successfully change |
 | Basic Flow  | 1. User presses a mood and edits it<br>2. User presses the location and changes to new location  |
 | Exceptions  | GPS signal not found  |
-| Related Use Cases  |   |  
+| Related Use Cases  |  04.01 & 04.02 |  
 <br>
 <br>
 ###  05.01    Offline Mode
