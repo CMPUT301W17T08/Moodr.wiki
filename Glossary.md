@@ -32,7 +32,7 @@
 **External Reference**   
 
 Libraries:   
-Elastic Search, Google Map, GPS, Gallery, Camera  
+[Elastic Search](https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html), [Google Map](https://developers.google.com/maps/web-services/client-library), [GPS](https://developer.android.com/reference/android/location/Location.html), [Gallery](http://stacktips.com/tutorials/android/android-gridview-example-building-image-gallery-in-android), [Camera](https://developer.android.com/guide/topics/media/camera.html)  
 
 Related products:   
 [Mood Messager](https://play.google.com/store/apps/details?id=com.calea.echo&hl=en)
