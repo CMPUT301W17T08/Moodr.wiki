@@ -12,8 +12,7 @@ Fully implemented
 * 01.02 Log in  
 Fully implemented
 
-* 01.03 Log out 
-
+* 01.03 Log out  
 Not implemented 
 
 
