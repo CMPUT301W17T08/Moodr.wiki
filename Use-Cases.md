@@ -234,3 +234,16 @@
 | Exceptions  | GPS signal not found  |
 | Related Use Cases  |   |  
 <br>
+<br>
+###  05.01    Offline Mode
+| Name  | Edit location Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow users to edit the location of their mood |
+| Trigger  | Click on the edit bottom on the selected mood |
+| Pre-condition  | Starting edit mood event  |
+| Post-condition  | Location successfully change |
+| Basic Flow  | Content Cell  |
+| Exceptions  | GPS signal not found  |
+| Related Use Cases  |   |  
+<br>
