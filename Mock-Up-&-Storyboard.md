@@ -21,13 +21,33 @@
 
 
 ---
-* Side menu  
-
-
-
-![Side menu](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/4.1-Side%20menu%20(Home).png)
-
+* Main Screen  
+![Main Screen](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/4.1-Main%20screen-%20profile.png)
 
 ---
-* My Mood History  
-![Mood History](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/9.1-My%20mood%20history%20map.png)
+* Filter Main 
+![Filer](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/5.1-Main%20screen-%20profile%20filter.png) 
+ 
+---  
+* Filter by Mood  
+![Filter by Mood](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/6.1-Main%20screen-%20profile%20(filter%20by%20mood).png)  
+  
+---  
+* Filter by keyword  
+![Filter by keyword](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/7.1-Main%20screen-%20profile%20(filter%20by%20keyword).png)  
+  
+---  
+* Add Mood  
+![Add Mood](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/8.1-Add%20Mood.png)  
+
+---
+* Edit Mood  
+![Edit Mood](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/9.1-Edit%20mood.png)
+
+---
+* Friend's profile  
+![Friend's profile](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/10.1-Friend's%20profile.png)  
+ 
+---
+* Friend's profile filer
+![Friend's profile filter](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/11.1-Friend's%20profile%20filter.png)
