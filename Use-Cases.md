@@ -3,11 +3,8 @@
 ### Sign up, in and out  
 
 * 01.01 Sign up  
-
 * 01.02 Log in  
-
-* 01.03 Log out  
-  
+* 01.03 Log out   
 * 01.04 Find Username     
  
   
@@ -16,9 +13,7 @@
   
   
 * 02.01 Add Mood  
-
 * 02.02 Delete Mood  
-
 * 02.03 Edit Mood  
 
  
@@ -33,9 +28,7 @@
   
 ### Maps  
 * 04.01 View maps         
-
 * 04.02 Add/Refresh real-time location    
-
 * 04.03 Edit location  
  
 ### Offline Mode  
