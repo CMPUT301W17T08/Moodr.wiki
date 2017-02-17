@@ -137,8 +137,7 @@
 | Trigger  | Click on the follow bottom on other users' main page |
 | Pre-condition  | ??? |
 | Post-condition  | Request sent to selected user |
-| Basic Flow  | 1. User goes to another user's profile page<br>2. User clicks the follow button<br> 3. User must wait
-until followed user accepts follow request<br> 4. After accepted, user now receives followed user's moods  |
+| Basic Flow  | 1. User goes to another user's profile page<br>2. User clicks the follow button<br>3. User must wait until followed user accepts follow request<br>4. After accepted, user now receives followed user's moods  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
@@ -166,8 +165,7 @@ until followed user accepts follow request<br> 4. After accepted, user now recei
 | Trigger  | Click on the decline bottom on the request page |
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | None |
-| Basic Flow  | 1. Another user requests to follow<br> 2. After declining, nothing happens, user who tried to follow
-does not receive user's moods.
+| Basic Flow  | 1. Another user requests to follow<br>2. After declining, nothing happens, user who tried to follow does not receive user's moods.
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
