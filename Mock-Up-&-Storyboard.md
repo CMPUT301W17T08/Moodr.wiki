@@ -87,3 +87,27 @@
 --- 
 * My Mood history
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/24.1-My%20mood%20history%20map.png)
+
+---
+* My Mood history detail
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/25.1-My%20mood%20history%20map%20(Detail).png)
+
+---
+* Explore Map
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/26.1-Explore%20map.png)
+
+---
+* Explore Map detail
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/27.1-Explore%20map%20(Detail).png)
+
+---
+* Following Map
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/28.1-Following%20map.png)
+
+---
+* Following Map detail
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/29.1-Following%20map%20(Detail).png)
+
+---
+* Request
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/30.1-Requests.png)
