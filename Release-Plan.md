@@ -1,5 +1,6 @@
 <br>
-##Version 0.1 Half-way Prototype by 2017-03-13 16:00
+##Version 0.1 Half-way Prototype 
+by 2017-03-13 16:00
 
 ### Use Cases Implementation
 
@@ -19,7 +20,7 @@ Not implemented
 Not implemented
 
 
-**Mood **
+**Mood**
   
   
 * 02.01 Add Mood  
@@ -36,7 +37,7 @@ Not implemented
 
  
   
-**Follower and Followee  **  
+**Follower and Followee**  
 
 * 03.01 Follow  
 Not implemented
@@ -53,7 +54,7 @@ Not implemented
 * 03.05 View Followee list  
 Not implemented
 
-**Maps  **
+**Maps**
 * 04.01 View maps  
 Fully implemented       
 
@@ -86,7 +87,7 @@ Not implemented
 * Open _menu_.
 * Open and view _map_.
 
-**Unavailable  **
+**Unavailable**
 * Retrieve an existing _username_.
 * Log out
 * Filter _mood history_ to show _mood events_ occurred in the most recent week.
