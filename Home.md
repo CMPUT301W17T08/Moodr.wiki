@@ -4,7 +4,7 @@
 What is Moodr?
 ---
 
-**Moodr** is an app for ....  
+**Moodr** is  a simple, attractive, and easy-to-use social networking Android mobile device application to allow users to **share their moods** with others. Moodr includes GPS function to allow users to find friends' moods with Map option.  Offline Mood is also available.
 
 
 <br>
