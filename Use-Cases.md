@@ -15,6 +15,7 @@
 * 02.01 Add Mood  
 * 02.02 Delete Mood  
 * 02.03 Edit Mood  
+* 02.04 Mood Filter
 
  
   
@@ -147,7 +148,7 @@
 | Trigger  | Click on filer button at the top right corner of the app  |
 | Pre-condition  | None  |
 | Post-condition  | Screen refreshed and shows filtered results |
-| Basic Flow  | 1. User click on the filter button <br>2. App shows a drop down list let user <br>3. User enters the info they wish to change  |
+| Basic Flow  | 1. User click on the filter button <br>2. App shows a drop down list let user to choose from different filter methods <br>3. User click on one of the option  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   | 
 
