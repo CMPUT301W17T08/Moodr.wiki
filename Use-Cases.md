@@ -153,8 +153,7 @@ until followed user accepts follow request<br> 4. After accepted, user now recei
 | Trigger  | Click on the accept bottom on the request page |
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | Sender successfully follow receiver |
-| Basic Flow  | 1. Another user requests to follow<br> 2. After accepting, following user receives user's mood
-updates  |
+| Basic Flow  | 1. Another user requests to follow<br> 2. After accepting, following user receives user's mood updates  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
