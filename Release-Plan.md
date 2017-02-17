@@ -1,7 +1,7 @@
 <br>
 **Version 0.1 Half-way Prototype**
 
-## Use Cases 
+## Use Cases Implementation
 
 ***
 ### Sign up, in and out  
@@ -15,6 +15,9 @@ Fully implemented
 * 01.03 Log out  
 Not implemented 
 
+* 01.04 Find Username  
+Not implemented
+
 
 ###Mood 
   
@@ -27,6 +30,9 @@ Fully implemented
 
 * 02.03 Edit Mood  
 Fully implemented
+
+* 02.04 Mood Filter  
+Not implemented
 
  
   
@@ -81,6 +87,7 @@ Not implemented
 * Open and view _map_.
 
 ### Unavailable  
+* Retrieve an existing _username_.
 * Log out
 * Filter _mood history_ to show _mood events_ occurred in the most recent week.
 * Filter _mood history_ to show _mood events_ with a particular _emotional state_.
