@@ -1,5 +1,6 @@
 <br>
-**Special Terminology**
-| Name | Definition |
+**Special Terminology**  
+
+| Name | Definition | |
 
 **External Reference**
