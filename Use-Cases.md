@@ -125,6 +125,20 @@
 
   
 
+<br>
+
+###  03.01    Follow
+| Name  | Follow Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow one user to send follow request to other users |
+| Trigger  | Click on the follow bottom on other users' main page |
+| Pre-condition  | ??? |
+| Post-condition  | Request sent to selected user |
+| Basic Flow  | Content Cell  |
+| Exceptions  | Internet connection error  |
+| Related Use Cases  |   |  
+<br>
 
 
 
