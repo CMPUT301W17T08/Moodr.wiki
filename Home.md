@@ -9,7 +9,7 @@
 <br>
 
 
-##  Resources
+##  Resources 
 * [Introduction](https://github.com/CMPUT301W17T08/Moodr/wiki/Introduction)          
 * [Use Cases](https://github.com/CMPUT301W17T08/Moodr/wiki/Use-Cases)
 * [Mock Up & Storyboard](https://github.com/CMPUT301W17T08/Moodr/wiki/Mock-Up-&-Storyboard)
