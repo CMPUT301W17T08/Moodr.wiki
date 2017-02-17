@@ -9,7 +9,6 @@ What is Moodr?
 
 <br>
 <br>
-<br>
 
 
 ##  Resources 
