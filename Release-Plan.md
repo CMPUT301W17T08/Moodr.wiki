@@ -26,17 +26,22 @@ Fully implemented with [add photo] and [add location] implemented
 Fully implemented
 
 * 02.03 Edit Mood  
-Fully implemented  
+Partially implemented, [edit location] will not be implemented  
 
  
   
 ### Follower and Followee    
 
 * 03.01 Follow  
+Not implemented
 * 03.02 Accept  
+Not implemented
 * 03.03 Decline  
+Not implemented
 * 03.04 View Follower list  
+Not implemented
 * 03.05 View Followee list  
+Not implemented
   
 ### Maps  
 * 04.01 View maps         
