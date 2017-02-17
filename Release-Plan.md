@@ -48,11 +48,15 @@ Not implemented
 Not implemented
   
 ### Maps  
-* 04.01 View maps         
+* 04.01 View maps  
+Fully implemented       
 
-* 04.02 Add/Refresh real-time location    
+* 04.02 Add/Refresh real-time location  
+Not implemented  
 
 * 04.03 Edit location  
+Not implemented
  
 ### Offline Mode  
-* 05.01 Offline behaviour
+* 05.01 Offline behaviour  
+Not implemented
