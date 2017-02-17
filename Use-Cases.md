@@ -6,7 +6,10 @@
 
 * 01.02 Log in  
 
-* 01.03 Log out    
+* 01.03 Log out  
+  
+* 01.04 Find Username     
+ 
   
 
 ###Mood 
@@ -55,7 +58,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to create an account  |
-| Trigger  | Click on the sign up bottom  |
+| Trigger  | Click on the sign up button  |
 | Pre-condition  | Must have an email  |
 | Post-condition  | Account created |
 | Basic Flow  | 1. User enters unique username<br>2. User clicks signup button<br>3. User taken directly to homepage with new profile |
@@ -67,7 +70,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to log in  |
-| Trigger  | Click on the Login bottom  |
+| Trigger  | Click on the Login button  |
 | Pre-condition  | Must have an account  |
 | Post-condition  | Enter the app -> to the Home page |
 | Basic Flow  | 1. User enters their unique username<br>2. User presses login button<br>3. User is taken to their profile page  |
@@ -80,19 +83,32 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to log out  |
-| Trigger  | Click on the log out bottom  |
+| Trigger  | Click on the log out button  |
 | Pre-condition  | Must successfully login |
 | Post-condition  | Account log out |
 | Basic Flow  | 1. User clicks logout button<br>2. App is taken back to login page |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
+<br>  
+###  01.04    Find Username
+| Name  | Find Username Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to get their username by entering email address  |
+| Trigger  | Click on the forgot username button |
+| Pre-condition  | Must successfully register with email address |
+| Post-condition  | Username being sent to user's email |
+| Basic Flow  | 1. User clicks forgot username button<br>2. App show up a subscreen to prompt user enter email address |
+| Exceptions  | Internet connection error  |
+| Related Use Cases  |   |  
 <br>
+
 ###  02.01    Add Mood
 | Name  | Add Mood Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to start creating a new mood  |
-| Trigger  | Click on the Add Mood bottom  |
+| Trigger  | Click on the Add Mood button |
 | Pre-condition  | User successfully login  |
 | Post-condition  | New mood event shows up on the top of the moods' list |
 | Basic Flow  | 1. User presses "Add Mood" button<br>2. User is taken to the add mood event<br>3. User selects mood drop-down and picks preselected moods<br>4. User selects Trigger textView and enters their text<br>5. User selects social situation drop-down and selects preselected situations<br>6. User chooses to enter picture for their mood<br>7. User chooses to add their current location<br>8. User presses checkmark at top of page<br>9. App takes user back to homepage    |
@@ -106,7 +122,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to delete their own mood |
-| Trigger  | Click on the delete bottom after clicked on the mood which user want to delete |
+| Trigger  | Click on the delete button after clicked on the mood which user want to delete |
 | Pre-condition  | Must have a mood  |
 | Post-condition  | Selected mood deleted |
 | Basic Flow  | 1. User clicks on a mood<br>2. User clicks on delete button<br>3. User is prompted if they are sure they want to delete<br>4. If yes is selected, mood is deleted  |
@@ -118,7 +134,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to edit their mood  |
-| Trigger  | Click on the edit bottom after clicked on the mood which user want to edit  |
+| Trigger  | Click on the edit button after clicked on the mood which user want to edit  |
 | Pre-condition  | Must have a mood  |
 | Post-condition  | Selected mood edited |
 | Basic Flow  | 1. User long presses the mood they wish to view<br>2. User presses edit button<br>3. User enters the info they wish to change  |
@@ -134,7 +150,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow one user to send follow request to other users |
-| Trigger  | Click on the follow bottom on other users' main page |
+| Trigger  | Click on the follow button on other users' main page |
 | Pre-condition  | ??? |
 | Post-condition  | Request sent to selected user |
 | Basic Flow  | 1. User goes to another user's profile page<br>2. User clicks the follow button<br>3. User must wait until followed user accepts follow request<br>4. After accepted, user now receives followed user's moods  |
@@ -148,7 +164,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow one user to accept follow request from other users |
-| Trigger  | Click on the accept bottom on the request page |
+| Trigger  | Click on the accept button on the request page |
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | Sender successfully follow receiver |
 | Basic Flow  | 1. Another user requests to follow<br> 2. After accepting, following user receives user's mood updates  |
@@ -162,7 +178,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow one user to decline follow request from other users |
-| Trigger  | Click on the decline bottom on the request page |
+| Trigger  | Click on the decline button on the request page |
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | None |
 | Basic Flow  | 1. Another user requests to follow<br>2. After declining, nothing happens, user who tried to follow does not receive user's moods.
@@ -175,7 +191,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to view their follower |
-| Trigger  | Click on the follower bottom on the profile page |
+| Trigger  | Click on the follower button on the profile page |
 | Pre-condition  | ???  |
 | Post-condition  | Follower list shows up |
 | Basic Flow  | 1. User presses follower button on main page<br>2. User can view list of all followers  |
@@ -188,7 +204,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to view their followee |
-| Trigger  | Click on the followee bottom on the profile page |
+| Trigger  | Click on the followee button on the profile page |
 | Pre-condition  | ???  |
 | Post-condition  | Followee list shows up |
 | Basic Flow  | 1. User presses followee button on main page<br>2. User can view list of all followee |
@@ -201,7 +217,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow user to see surrounding people's mood |
-| Trigger  | Click on the map bottom on the Home page |
+| Trigger  | Click on the map button on the Home page |
 | Pre-condition  | ???  |
 | Post-condition  | Map shows up |
 | Basic Flow  | 1. User presses "map view" button<br>2. User is shown map with other user's moods within 5km  |
@@ -214,7 +230,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | 1.Allow users to stick location with their mood<br> 2.Allow users to relocate for more accurate location |
-| Trigger  | Click on the locate bottom on the add mood page |
+| Trigger  | Click on the locate button on the add mood page |
 | Pre-condition  | Starting add mood event  |
 | Post-condition  | Location successfully stick with the mood |
 | Basic Flow  | Content Cell  |
@@ -227,7 +243,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow users to edit the location of their mood |
-| Trigger  | Click on the edit bottom on the selected mood |
+| Trigger  | Click on the edit button on the selected mood |
 | Pre-condition  | Starting edit mood event  |
 | Post-condition  | Location successfully change |
 | Basic Flow  | 1. User presses a mood and edits it<br>2. User presses the location and changes to new location  |
@@ -240,7 +256,7 @@
 | ------------- | ------------- |
 | Primary Actor  | User  |
 | Goal  | Allow users to edit the location of their mood |
-| Trigger  | Click on the edit bottom on the selected mood |
+| Trigger  | Click on the edit button on the selected mood |
 | Pre-condition  | Starting edit mood event  |
 | Post-condition  | Location successfully change |
 | Basic Flow  | Content Cell  |
