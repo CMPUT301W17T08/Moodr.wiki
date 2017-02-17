@@ -1,5 +1,5 @@
 <br>
-**Version 0.1 Half-way Prototype**
+**Version 0.1 Half-way Prototype** by 2017-03-13 16:00
 
 ## Use Cases Implementation
 
