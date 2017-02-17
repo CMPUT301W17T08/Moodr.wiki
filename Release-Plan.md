@@ -20,6 +20,7 @@ Not implemented
   
   
 * 02.01 Add Mood  
+Fully implemented with [add photo] and [add location] implemented
 
 * 02.02 Delete Mood  
 
