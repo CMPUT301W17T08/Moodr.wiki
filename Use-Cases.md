@@ -109,7 +109,8 @@
 | Trigger  | Click on the delete bottom after clicked on the mood which user want to delete |
 | Pre-condition  | Must have a mood  |
 | Post-condition  | Selected mood deleted |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User clicks on a mood<br>2. User clicks on delete button<br>3. User is prompted if they are sure
+they want to delete<br>4. If yes is selected, mood is deleted  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
@@ -121,7 +122,7 @@
 | Trigger  | Click on the edit bottom after clicked on the mood which user want to edit  |
 | Pre-condition  | Must have a mood  |
 | Post-condition  | Selected mood edited |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User long presses the mood they wish to view<br>2. User presses edit button<br>3. User enters the info they wish to change  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   | 
 
@@ -137,7 +138,8 @@
 | Trigger  | Click on the follow bottom on other users' main page |
 | Pre-condition  | ??? |
 | Post-condition  | Request sent to selected user |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User goes to another user's profile page<br>2. User clicks the follow button<br> 3. User must wait
+until followed user accepts follow request<br> 4. After accepted, user now receives followed user's moods  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
@@ -151,7 +153,8 @@
 | Trigger  | Click on the accept bottom on the request page |
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | Sender successfully follow receiver |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. Another user requests to follow<br> 2. After accepting, following user receives user's mood
+updates  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
@@ -165,7 +168,8 @@
 | Trigger  | Click on the decline bottom on the request page |
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | None |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. Another user requests to follow<br> 2. After declining, nothing happens, user who tried to follow
+does not receive user's moods.
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |   |  
 <br>
@@ -178,7 +182,7 @@
 | Trigger  | Click on the follower bottom on the profile page |
 | Pre-condition  | ???  |
 | Post-condition  | Follower list shows up |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User presses follower button on main page<br>2. User can view list of all followers  |
 | Exceptions  | No follower  |
 | Related Use Cases  |   |  
 <br>
@@ -191,7 +195,7 @@
 | Trigger  | Click on the followee bottom on the profile page |
 | Pre-condition  | ???  |
 | Post-condition  | Followee list shows up |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User presses followee button on main page<br>2. User can view list of all followee |
 | Exceptions  | No followee  |
 | Related Use Cases  |   |  
 <br>
@@ -204,7 +208,8 @@
 | Trigger  | Click on the map bottom on the Home page |
 | Pre-condition  | ???  |
 | Post-condition  | Map shows up |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User presses "map view" button<br>2. User is shown map with other user's moods within
+5km  |
 | Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
 | Related Use Cases  |   |  
 <br>
@@ -230,22 +235,21 @@
 | Trigger  | Click on the edit bottom on the selected mood |
 | Pre-condition  | Starting edit mood event  |
 | Post-condition  | Location successfully change |
-| Basic Flow  | Content Cell  |
+| Basic Flow  | 1. User presses a mood and edits it<br>2. User presses the location and changes to 
+new location  |
 | Exceptions  | GPS signal not found  |
 | Related Use Cases  |   |  
 <br>
 <br>
 ###  05.01    Offline Mode
-| Name  | Offline Behaviour Event|
+| Name  | Edit location Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal  | Allow users to using the app offine |
-| Trigger  | Click on the offline mode bottom  |
-| Pre-condition  | User successfully login  |
+| Goal  | Allow users to edit the location of their mood |
+| Trigger  | Click on the edit bottom on the selected mood |
+| Pre-condition  | Starting edit mood event  |
 | Post-condition  | Location successfully change |
 | Basic Flow  | Content Cell  |
-| Exceptions  | ??? |
+| Exceptions  | GPS signal not found  |
 | Related Use Cases  |   |  
 <br>
-<br>
-<a href='#top'>Back to Top</a>
