@@ -23,8 +23,10 @@ Not implemented
 Fully implemented with [add photo] and [add location] implemented
 
 * 02.02 Delete Mood  
+Fully implemented
 
 * 02.03 Edit Mood  
+Fully implemented  
 
  
   
