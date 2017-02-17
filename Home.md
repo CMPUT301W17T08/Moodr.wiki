@@ -1,6 +1,6 @@
 Welcome to the Moodr wiki!  
   
-[App description]
+[App description should be typed here]
 
 
 
