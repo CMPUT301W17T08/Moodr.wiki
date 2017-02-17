@@ -29,7 +29,7 @@
 | Logout| Terminates current username, returns user to login page, and allows user to login with a different(or same) username. | |
 
 
-**External Reference**
+**External Reference**   
 Libraries: 
 Elastic Search, Google Map, GPS, Gallery, Camera  
 Related products:
