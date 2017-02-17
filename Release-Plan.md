@@ -7,6 +7,7 @@
 ### Sign up, in and out  
 
 * 01.01 Sign up  
+fully implemented
 
 * 01.02 Log in  
 
