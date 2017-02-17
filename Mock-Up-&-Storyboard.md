@@ -111,3 +111,32 @@
 ---
 * Request
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/30.1-Requests.png)
+
+---
+* Find friends (Add)
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/31.1-Find%20friends%20(Add).png)
+
+---
+* Find friends (Add-Search)
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/32.1-Find%20friends%20(Add)%20(Search).png)
+
+---
+* Find friends (Following)
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/33.1-Find%20friends%20(Following).png)
+
+---
+* Find friends (Following-search)
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/34.1-Find%20friends%20(Following)%20(Search).png)
+
+---
+* My Mood
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/35.1-My%20mood.png)
+
+---
+* My Mood (Delete)
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/36.1-My%20mood%20(Delete).png)
+
+---
+* Someone's Mood
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/37.1-Someone's%20mood.png)
+
