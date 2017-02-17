@@ -3,12 +3,10 @@
 
 | Name | Definition | 
 | ------------- | ------------- | 
-| User | |
-| Participant | |
-| Administrator| |
-| Mood | a | 
+| User/Participant | Everyone who uses the app for its intended purposes. |
+| Mood | Contains emotional state, trigger, social situation, photo, and location. Each mood has a specified date | 
 | Username | A unique mix of upper and lower case letters and numbers of 0 - 9 |
-| Date | |
+| Date | date and time(hour/minute/second), used to specify the time when a mood is created. But can be changed. |
 | Emotional state | |
 | Trigger | |
 | Social situation| |
