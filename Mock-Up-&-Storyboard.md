@@ -140,3 +140,5 @@
 * Someone's Mood
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/37.1-Someone's%20mood.png)
 
+<br>
+<a href='#top'>Back to Top</a>
