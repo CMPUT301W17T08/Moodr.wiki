@@ -1,2 +1,1 @@
-<br>
-For Part 3
+![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/Moodr-UML.png)
