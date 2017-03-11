@@ -31,7 +31,7 @@ that will always be shown.
 ![Main Screen](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/4.1-Main%20screen-%20profile.png)
 
 ---
-* Filter Main 
+* Filter Main  
 Filters each mood by exactly what is stated on the filter menu.
 ![Filer](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/5.1-Main%20screen-%20profile%20filter.png) 
  
