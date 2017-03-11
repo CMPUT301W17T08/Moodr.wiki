@@ -32,7 +32,7 @@ that will always be shown.
 
 ---
 * Filter Main 
-Filter filters each mood by exactly what is stated on the filter menu.
+Filters each mood by exactly what is stated on the filter menu.
 ![Filer](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/5.1-Main%20screen-%20profile%20filter.png) 
  
 ---  
@@ -57,6 +57,7 @@ finished press the checkmark action button.
 
 ---
 * Friend's profile  
+
 Friend's profile shows the profile of each friend the user has, friend is two-ways. The tabs are two seperate screens."list" shows the list of moods for that friend. "Map" shows where each mood the friend has was located.
 ![Friend's profile](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/10.1-Friend's%20profile.png)  
  
@@ -91,6 +92,7 @@ Clicking the filter icon at the top right will filter by the requested option
 
 ---
 * Side menu
+
 The side menu is brought up by clicking the top left menu icon. Once clicked, the menu opens up from the side and
 the user may click an option to select a page they wish to go to. If the user wants to exit out of the menu they must
 click on the screen that is not part of the menu.
@@ -98,6 +100,7 @@ click on the screen that is not part of the menu.
 
 ---
 * Stranger profile
+
 Profile of a user who is not your friend. Unable to see their moods.
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/19.1-Stranger's%20profile.png)
 
@@ -112,6 +115,7 @@ Shows the history of moods on a map
 
 ---
 * Explore Map
+
 Shows other people's moods on a map that are near you, to a 10KM radius
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/26.1-Explore%20map.png)
 
@@ -129,22 +133,26 @@ Shows other people's moods on a map that are near you, to a 10KM radius
 
 ---
 * Requests
+
 The requests page allows you to confirm or deny a friend request from another user. Once a request is accepted or denied
 the user is taken off the page and if accept is clicked they are placed onto the friends list.
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/30.1-Requests.png)
 
 ---
 * Find friends (Add)
+
 Gives a list of users you may add
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/31.1-Find%20friends%20(Add).png)
 
 ---
 * Find friends (Add-Search)
+
 Can enter any username which will bring up the user with the selected username. Must be exact.
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/32.1-Find%20friends%20(Add)%20(Search).png)
 
 ---
 * Find friends (Following)
+
 The following tab which clicked gives a list of friends that are currently following you.
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/33.1-Find%20friends%20(Following).png)
 
@@ -154,16 +162,19 @@ The following tab which clicked gives a list of friends that are currently follo
 
 ---
 * My Mood
+
 The details of a mood when selected. The pencil icon edits the mood. The X icon deletes the mood. 
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/35.1-My%20mood.png)
 
 ---
 * My Mood (Delete)
+
 Once delete is pressed, a toast pops up asking the user is they are sure of their decision.
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/36.1-My%20mood%20(Delete).png)
 
 ---
 * Someone's Mood
+
 Option to see someone's mood, no delete or edit option available.
 ![](https://github.com/CMPUT301W17T08/Moodr/blob/master/doc/protoio-Moodr-screenshots/37.1-Someone's%20mood.png)
 
