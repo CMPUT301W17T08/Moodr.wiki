@@ -79,7 +79,7 @@ Fully implemented
 
 **Menu**  
 
-* 07.01 Side Menu  
+* 07.01 View Side Menu  
 Fully implemented
 
 
