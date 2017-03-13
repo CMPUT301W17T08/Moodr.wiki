@@ -71,10 +71,14 @@ Not implemented
 
 **Profiles**  
 
-* 06.01 View Friend/Current User Profile  
+* 06.01 View Current User Profile  
 Fully implemented
 
-* 06.02 View Strange Profile  
+
+* 06.02 View Friend User Profile  
+Fully implemented
+
+* 06.03 View Strange Profile  
 Fully implemented
 
 **Menu**  
