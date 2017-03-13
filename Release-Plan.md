@@ -54,7 +54,7 @@ Not implemented
 
 **Maps**
 * 04.01 View maps  
-Fully implemented       
+Not implemented       
 
 * 04.02 Add/Refresh real-time location  
 Not implemented  
@@ -63,7 +63,7 @@ Not implemented
 Not implemented
  
 **Offline Mode**  
-* 05.01 Offline behaviour  
+* 05.01 Offline behavior  
 Not implemented
 
 **Profiles**  
