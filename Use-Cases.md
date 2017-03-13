@@ -332,15 +332,15 @@
 | Related Use Cases  | 03.04  |  
 <br>
 <br>
-###  06.03   View Friend Profile
-| Name  | View Friend Profile Event|
+###  06.03   View Stranger Profile
+| Name  | View Stranger Profile Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal  | Allow users to view his/her friend's profile along with a list of his/her friend mood history |
-| Trigger  | User clicks on the a friend from the follower list |
-| Pre-condition  | Users must have a friend  |
-| Post-condition  | Screen changed to friend's profile page |
-| Basic Flow  | 1. User clicks on a friend <br>2. Screen changed to friend's profile page |
+| Goal  | Allow users to view a stranger profile |
+| Trigger  | User clicks on the a stranger from the search stranger list  |
+| Pre-condition  | There exists at least one stranger from the searched stranger list  |
+| Post-condition  | Screen changed to stranger's profile page |
+| Basic Flow  | 1. User clicks on a stranger <br>2. Screen changed to stranger's profile page |
 | Related Use Cases  | 03.04  |  
 <br>
 <br>
