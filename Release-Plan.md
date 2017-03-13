@@ -71,10 +71,10 @@ Not implemented
 
 **Profiles**  
 
-* 06.01 View Friend/Current User Profile  
+* 06.01 Friend/Current User Profile  
 Fully implemented
 
-* 06.02 View Strange Profile  
+* 06.02 Strange Profile  
 Fully implemented
 
 
@@ -87,16 +87,16 @@ Fully implemented
 ***
 
 **Available**
-* Sign up with a unique _username_.
-* Sign in with _username_.
 * Create a new _mood_.
-* Set _date_, _emotional state_, _trigger_, _social situation_, _photo_, and _location_.
+* Set _emotional state_, _trigger_ and _social situation_ to a mood.
 * Add the _mood_ to _mood history_.
-* View my _mood history_ sorted by chronological order.
 * Edit _date_, _emotional state_, _trigger_, _social situation_, _photo_, and _location_ for existing _mood_ in _mood history_.
 * Delete a _mood_ in _mood history_.
-* Open _menu_.
-* Open and view _map_.
+* View current user profile.
+* View friend's profile.
+* View stranger profile.
+* View a mood's detail.
+* View a list of latest mood from users that the current user is following.
 
 **Unavailable**
 * Retrieve an existing _username_.
