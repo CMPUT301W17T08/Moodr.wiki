@@ -112,6 +112,9 @@ Fully implemented
 * Log out
 * View friend's profile.
 * View stranger's profile.
+* View follower list.
+* View followee list.
+* Search and display a list of stranger.
 * View a list of latest mood from users that the current user is following.
 * Add photo and location when creating a new mood.
 * Edit a mood.
