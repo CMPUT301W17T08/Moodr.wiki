@@ -1,5 +1,5 @@
 <br>
-##Version 0.1 Half-way Prototype 
+##Half-way Prototype 
 by Monday, 13 March 2017, 4:00 PM (Project part 4 due time)
 
 ### Use Cases Implementation
@@ -134,7 +134,7 @@ Fully implemented
 * _Offline mode_.
 
 
-##Version 0.1 Final Prototype 
+##Final Prototype 
 by Monday, 3 April 2017, 4:00 PM (Project part 5 due time)
 
 ### March 17, 2017
