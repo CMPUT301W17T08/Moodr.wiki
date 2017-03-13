@@ -55,6 +55,9 @@ Not implemented
 * 03.05 View Followee list  
 Not implemented
 
+* 03.06 View Stranger list  
+Not implemented
+
 **Maps**
 * 04.01 View maps  
 Not implemented       
