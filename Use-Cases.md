@@ -256,6 +256,18 @@
 | Related Use Cases  |  03.01 |  
 <br>
 <br>
+###  03.06    View Stranger list
+| Name  | View Stranger list Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to search for a stranger by name and view a list of strangers that matches the search term |
+| Trigger  | Enter a search term |
+| Pre-condition  | Must be on the find friend page and have a search term  |
+| Post-condition  | Display a list of strangers that matches the search term |
+| Basic Flow  | 1. User enters a search term<br>2. User can view a list strangers that matches the search term |
+| Related Use Cases  |  07.01 |  
+<br>
+<br>
 ###  04.01    View Map
 | Name  | View Map Event|
 | ------------- | ------------- |
@@ -341,7 +353,7 @@
 | Pre-condition  | There exists at least one stranger from the searched stranger list  |
 | Post-condition  | Screen changed to stranger's profile page |
 | Basic Flow  | 1. User clicks on a stranger <br>2. Screen changed to stranger's profile page |
-| Related Use Cases  | 03.04  |  
+| Related Use Cases  | 03.06  |  
 <br>
 <br>
 <a href='#top'>Back to Top</a>
