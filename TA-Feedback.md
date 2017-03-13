@@ -1,3 +1,5 @@
+March 2nd:
+
 Our use cases were missing the complete scope and requirements
 
 Go through the user stories and check to see if the use case covers it completely
