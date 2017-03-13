@@ -79,8 +79,9 @@ Fully implemented
 
 **Menu**  
 
-* 07.01 Side
+* 07.01 Side Menu  
 Fully implemented
+
 
 
 ***
