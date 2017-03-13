@@ -66,7 +66,7 @@ Not implemented
 * 05.01 Offline behaviour  
 Not implemented
 
-**Profile**  
+**Profiles**  
 * 06.01 View profile (friends and current user inclusive)
 Fully implemented
 
