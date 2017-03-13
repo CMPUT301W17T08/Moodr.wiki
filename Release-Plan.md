@@ -66,6 +66,13 @@ Not implemented
 * 05.01 Offline behaviour  
 Not implemented
 
+**Profile**  
+* 06.01 View profile (friends and current user inclusive)
+Fully implemented
+
+* 06.02 View Strange's profile 
+Fully implemented
+
 
 ***
 
