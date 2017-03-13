@@ -35,7 +35,7 @@ Not implemented
 Fully implemented
 
 * 02.06 Latest Moods   
-Not implemented
+Fully implemented
  
   
 **Follower and Followee**  
