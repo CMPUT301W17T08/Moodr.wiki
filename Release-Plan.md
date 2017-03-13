@@ -137,7 +137,7 @@ Fully implemented
 ##Final Prototype 
 by Monday, 3 April 2017, 4:00 PM (Project part 5 due time)
 
-### March 17, 2017 (Mainly finish up half-way implemented stuff.)
+### By March 17, 2017 (Mainly finish up half-way implemented stuff)
 ***
 **Sign up, in and out** 
 
@@ -152,7 +152,7 @@ by Monday, 3 April 2017, 4:00 PM (Project part 5 due time)
 * Mood filter should be fully working and implemented in activities that requires a filter.
 
  
-### March 24, 2017
+### By March 24, 2017
 ***
 **Follower and Followee**  
 
@@ -175,7 +175,7 @@ Fully working and implemented
 Fully working and implemented
 
 
-### March 31, 2017
+### By March 31, 2017
 ***
 **Maps**
 * 04.01 View maps  
