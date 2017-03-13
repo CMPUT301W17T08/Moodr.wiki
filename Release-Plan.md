@@ -31,10 +31,10 @@ Half-way implemented
 * 02.04 Mood Filter  
 Not implemented
 
-* 02.05 Mood Filter  
+* 02.05 View mood detail 
 Not implemented
 
-* 02.06 Mood Filter  
+* 02.06 View a list of latest following moods 
 Not implemented
 
 * 02.05 View mood detail
