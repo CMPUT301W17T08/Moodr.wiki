@@ -20,7 +20,7 @@ Not implemented
   
   
 * 02.01 Add Mood  
-Partially implemented without [add photo] and [add location] functionality.
+Partially implemented without [add photo] and [add location] functionality
 
 * 02.02 Delete Mood  
 Fully implemented
@@ -32,7 +32,7 @@ Half-way implemented
 Not implemented
 
 * 02.05 Mood Detail  
-Fully implemented
+Partially implemented without functionality to [view picture] and [view location]
 
 * 02.06 Latest Moods   
 Fully implemented
