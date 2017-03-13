@@ -4,8 +4,7 @@
 
 * 01.01 Sign up  
 * 01.02 Log in  
-* 01.03 Log out   
-* 01.04 Find Username     
+* 01.03 Log out        
  
   
 
@@ -15,7 +14,9 @@
 * 02.01 Add Mood  
 * 02.02 Delete Mood  
 * 02.03 Edit Mood  
-* 02.04 Mood Filter
+* 02.04 Mood Filter  
+* 02.05 Mood Detail  
+* 02.06 Latest Moods
 
  
   
@@ -33,7 +34,14 @@
 * 04.03 Edit location  
  
 ### Offline Mode  
-* 05.01 Offline behaviour
+* 05.01 Offline behavior
+
+### Profiles  
+* 06.01 Friend/Current User Profile  
+* 06.02 Strange Profile
+
+### Menu  
+* 07.01 Side Menu
    
  
   
