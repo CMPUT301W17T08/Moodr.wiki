@@ -61,7 +61,7 @@
 | Primary Actor  | User  |
 | Goal  | Allow user to create an account  |
 | Trigger  | Click on the sign up button  |
-| Pre-condition  | Must have an email  |
+| Pre-condition  | Must have an unique username  |
 | Post-condition  | Account created |
 | Basic Flow  | 1. User enters unique username<br>2. User clicks signup button<br>3. User taken directly to homepage with new profile |
 | Exceptions  | User name exists, cannot generate duplicates  |
@@ -75,9 +75,8 @@
 | Trigger  | Click on the Login button  |
 | Pre-condition  | Must have an account  |
 | Post-condition  | Enter the app -> to the Home page |
-| Basic Flow  | 1. User enters their unique username<br>2. User presses login button<br>3. User is taken to their profile page  |
-| Exceptions  | Username not exist, cannot validate  |
-| Related Use Cases  | 01.03  | 
+| Basic Flow  | 1. User enters his/her unique username<br>2. User presses login button<br>3. User is taken to their profile page  |
+| Exceptions  | Username not exist, cannot validate  | 
 
 <br>
 ###  01.03    Log Out
@@ -92,18 +91,7 @@
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |  01.02 |  
 <br>  
-###  01.04    Find Username
-| Name  | Find Username Event|
-| ------------- | ------------- |
-| Primary Actor  | User  |
-| Goal  | Allow user to get their username by entering email address  |
-| Trigger  | Click on the forgot username button |
-| Pre-condition  | Must successfully register with email address |
-| Post-condition  | Username being sent to user's email |
-| Basic Flow  | 1. User clicks forgot username button<br>2. App show up a subscreen to prompt user enter email address |
-| Exceptions  | Internet connection error  |
-| Related Use Cases  | 01.01  |  
-<br>
+
 
 ###  02.01    Add Mood
 | Name  | Add Mood Event|
@@ -129,7 +117,7 @@
 | Post-condition  | Selected mood deleted |
 | Basic Flow  | 1. User clicks on a mood<br>2. User clicks on delete button<br>3. User is prompted if they are sure they want to delete<br>4. If yes is selected, mood is deleted  |
 | Exceptions  | Internet connection error  |
-| 02.01  |   |  
+| Related Use Case  | 02.01  |  
 <br>
 ###  02.03    Edit Mood
 | Name  | Edit Mood Event|
@@ -171,7 +159,7 @@
 | Primary Actor  | User  |
 | Goal  | Allow one user to send follow request to other users |
 | Trigger  | Click on the follow button on other users' main page |
-| Pre-condition  | ??? |
+| Pre-condition  | Must be on a user profile page |
 | Post-condition  | Request sent to selected user |
 | Basic Flow  | 1. User goes to another user's profile page<br>2. User clicks the follow button<br>3. User must wait until followed user accepts follow request<br>4. After accepted, user now receives followed user's moods  |
 | Exceptions  | Internet connection error  |
