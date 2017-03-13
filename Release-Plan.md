@@ -75,7 +75,7 @@ Not implemented
 Fully implemented
 
 
-* 06.02 View Friend User Profile  
+* 06.02 View Friend Profile  
 Fully implemented
 
 * 06.03 View Strange Profile  
@@ -107,7 +107,8 @@ Fully implemented
 * Sign up
 * Sign in
 * Log out
-* View stranger profile.
+* View friend's profile.
+* View stranger's profile.
 * View a list of latest mood from users that the current user is following.
 * Add photo and location when creating a new mood.
 * Edit a mood.
