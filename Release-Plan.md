@@ -77,7 +77,10 @@ Fully implemented
 * 06.02 Strange Profile  
 Fully implemented
 
+**Menu**  
 
+* 07.01 Side
+Fully implemented
 
 
 ***
