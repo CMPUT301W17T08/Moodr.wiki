@@ -8,7 +8,7 @@ by Monday, 13 March 2017, 4:00 PM (Project part 4 due time)
 **Sign up, in and out** 
 
 * 01.01 Sign up  
-Half-way implemented
+Fully implemented
 
 * 01.02 Log in  
 Half-way implemented
@@ -98,6 +98,7 @@ Fully implemented
 ***
 
 **Available**
+* Sign up
 * Create a new _mood_.
 * Set _emotional state_, _trigger_ and _social situation_ to a mood.
 * Add the _mood_ to _mood history_.
@@ -107,8 +108,7 @@ Fully implemented
 * View a mood's detail.
 
 **Unavailable**
-* Sign up
-* Sign in
+* Log in
 * Log out
 * View friend's profile.
 * View stranger's profile.
@@ -141,51 +141,55 @@ by Monday, 3 April 2017, 4:00 PM (Project part 5 due time)
 ***
 **Sign up, in and out** 
 
-Finish up Sign up and Log in functionality.
-Fully implemented Log out functionality.
+* Finish up Log in functionality.
+* Fully implemented Log out functionality.
 
 **Mood**
-  
-Add Mood should be able to add photo and location.
-Mood Detail should be able to view photo and location.  
-Finish up Edit Mood should work as intended.  
-Mood filter should be fully implemented in activities that requires a filter.
+
+* Add Mood should be able to add photo and location.
+* Mood Detail should be able to view photo and location.  
+* Finish up Edit Mood should work as intended.  
+* Mood filter should be fully working and implemented in activities that requires a filter.
 
  
-  
+### March 24, 2017
+***
 **Follower and Followee**  
 
 * 03.01 Follow  
-Not implemented
+Fully working and implemented
 
 * 03.02 Accept  
-Not implemented
+Fully working and implemented
 
 * 03.03 Decline  
-Not implemented
+Fully working and implemented
 
 * 03.04 View Follower list  
-Not implemented
+Fully working and implemented
 
 * 03.05 View Followee list  
-Not implemented
+Fully working and implemented
 
 * 03.06 View Stranger list  
-Not implemented
+Fully working and implemented
 
+
+### March 31, 2017
+***
 **Maps**
 * 04.01 View maps  
-Not implemented       
+Fully working and implemented
 
 * 04.02 Add/Refresh real-time location  
-Not implemented  
+Fully working and implemented
 
 * 04.03 Edit location  
-Not implemented
+Fully working and implemented
  
 **Offline Mode**  
 * 05.01 Offline behavior  
-Not implemented
+Fully working and implemented
 
 
 <br>
