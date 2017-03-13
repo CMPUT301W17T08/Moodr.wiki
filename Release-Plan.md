@@ -133,5 +133,60 @@ Fully implemented
 * Display most recent _mood events_ of every participant (with _emotional state_) on map with events within 5km.
 * _Offline mode_.
 
+
+##Version 0.1 Final Prototype 
+by Monday, 3 April 2017, 4:00 PM (Project part 5 due time)
+
+### March 17, 2017
+***
+**Sign up, in and out** 
+
+Finish up Sign up and Log in functionality.
+Fully implemented Log out functionality.
+
+**Mood**
+  
+Add Mood should be able to add photo and location.
+Mood Detail should be able to view photo and location.  
+Finish up Edit Mood should work as intended.  
+Mood filter should be fully implemented in activities that requires a filter.
+
+ 
+  
+**Follower and Followee**  
+
+* 03.01 Follow  
+Not implemented
+
+* 03.02 Accept  
+Not implemented
+
+* 03.03 Decline  
+Not implemented
+
+* 03.04 View Follower list  
+Not implemented
+
+* 03.05 View Followee list  
+Not implemented
+
+* 03.06 View Stranger list  
+Not implemented
+
+**Maps**
+* 04.01 View maps  
+Not implemented       
+
+* 04.02 Add/Refresh real-time location  
+Not implemented  
+
+* 04.03 Edit location  
+Not implemented
+ 
+**Offline Mode**  
+* 05.01 Offline behavior  
+Not implemented
+
+
 <br>
 <a href='#top'>Back to Top</a>
