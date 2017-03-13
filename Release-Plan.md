@@ -93,14 +93,16 @@ Fully implemented
 * Edit _date_, _emotional state_, _trigger_, _social situation_, _photo_, and _location_ for existing _mood_ in _mood history_.
 * Delete a _mood_ in _mood history_.
 * View current user profile.
-* View friend's profile.
 * View stranger profile.
 * View a mood's detail.
 * View a list of latest mood from users that the current user is following.
 
 **Unavailable**
-* Retrieve an existing _username_.
+* Sign up
+* Sign in
 * Log out
+* Add photo and location when creating a new mood.
+* Edit a mood.
 * Filter _mood history_ to show _mood events_ occurred in the most recent week.
 * Filter _mood history_ to show _mood events_ with a particular _emotional state_.
 * Filter _mood history_ to show _mood events_ with _trigger_ containing a given word.
@@ -113,7 +115,7 @@ Fully implemented
 * Filter _following list_ to show _mood events_ with _trigger_ containing a given word.
 * Display _mood events_ on _map_ based on filtered _mood history list_.
 * Display _mood events_ on _map_ based on filtered _mood following list_.
-* Display most recent _mood events_ of every participant (with _emotional state_) with events within 5km.
+* Display most recent _mood events_ of every participant (with _emotional state_) on map with events within 5km.
 * _Offline mode_.
 
 <br>
