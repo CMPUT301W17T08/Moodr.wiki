@@ -8,29 +8,26 @@ by Monday, 13 March 2017, 4:00 PM (Project part 4 due time)
 **Sign up, in and out** 
 
 * 01.01 Sign up  
-Fully implemented
+Half-way implemented
 
 * 01.02 Log in  
-Fully implemented
+Half-way implemented
 
 * 01.03 Log out  
 Not implemented 
-
-* 01.04 Find Username  
-Not implemented
 
 
 **Mood**
   
   
 * 02.01 Add Mood  
-Fully implemented with [add photo] and [add location] implemented
+Partially implemented without [add photo] and [add location] functionality.
 
 * 02.02 Delete Mood  
 Fully implemented
 
 * 02.03 Edit Mood  
-Fully implemented
+Half-way implemented
 
 * 02.04 Mood Filter  
 Not implemented
