@@ -137,7 +137,7 @@ Fully implemented
 ##Final Prototype 
 by Monday, 3 April 2017, 4:00 PM (Project part 5 due time)
 
-### March 17, 2017
+### March 17, 2017 (Mainly finish up half-way implemented stuff.)
 ***
 **Sign up, in and out** 
 
