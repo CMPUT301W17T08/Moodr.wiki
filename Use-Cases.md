@@ -37,11 +37,12 @@
 * 05.01 Offline behavior
 
 ### Profiles  
-* 06.01 Friend/Current User Profile  
-* 06.02 Strange Profile
+* 06.01 View Current User Profile  
+* 06.02 View Friend Profile  
+* 06.03 View Strange Profile
 
 ### Menu  
-* 07.01 Side Menu
+* 07.01 View Side Menu
    
  
   
@@ -153,21 +154,40 @@
 <br>
 
 <br>
-###  02.04    Mood Filter
-| Name  | Mood Filter Event|
+###  02.05    Mood Detail
+| Name  | Mood Detail Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal  | Allow user to filter mood history  |
-| Trigger  | Click on filer button at the top right corner of the app  |
-| Pre-condition  | None  |
-| Post-condition  | Screen refreshed and shows filtered results |
-| Basic Flow  | 1. User click on the filter button <br>2. App shows a drop down list let user to choose from different filter methods <br>3. User click on one of the option  |
+| Goal  | Allow user to view a particular mood's detail   |
+| Trigger  | Click on a mood on a mood list  |
+| Pre-condition  | Must have a mood  |
+| Post-condition  | The mood's detail is shown on screen |
+| Basic Flow  | 1. User click on the mood they wish to view <br>2. System changes to the mood detail screen and mood details are shown  |
 | Exceptions  | Internet connection error  |
-| Related Use Cases  |  02.01 & 02.03 | 
 
   
 
 <br>
+
+<br>
+###  02.06    Latest Mood
+| Name  | Latest Mood Event |
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Display a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order   |
+| Trigger  | Click on Latest on the side menu   |
+| Pre-condition  | Opened the side menu  |
+| Post-condition  | Screen changed and a displayed a list of moods |
+| Basic Flow  | 1. User click on the Latest button <br>2. System changes to the Latest screen and a list of mood is shown  |
+| Exceptions  | Internet connection error  |
+| Related Use Cases  | 07.01  | 
+
+  
+
+<br>
+
+
+
 
 ###  03.01    Follow
 | Name  | Follow Event|
@@ -276,16 +296,52 @@
 <br>
 <br>
 ###  05.01    Offline Mode
-| Name  | Offline behaviour Event|
+| Name  | Offline behavior Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal  | Allow users to use the app offine |
+| Goal  | Allow users to use the app offline |
 | Trigger  | Click on the offline mode button |
 | Pre-condition  | Users have successfully login  |
 | Post-condition  | Offline mode start |
 | Basic Flow  | 1. User clicks on offline mode button<br>2. User can view his own mood history without network connection |
 | Exceptions  | Out of storage  |
 | Related Use Cases  | 01.02  |  
+<br>
+<br>
+###  06.01   View Current User Profile
+| Name  | View Current User Profile Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow users to view his/her own profile along with a list of his/her own mood history |
+| Trigger  | User clicks on the Home button on the side menu |
+| Pre-condition  | Users have opened the side menu  |
+| Post-condition  | Screen changed to current user's profile page |
+| Basic Flow  | 1. User clicks on the Home button <br>2. Screen changed to current user's profile page |
+| Related Use Cases  | 07.01  |  
+<br>
+<br>
+###  06.02   View Friend Profile
+| Name  | View Friend Profile Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow users to view his/her friend's profile along with a list of his/her friend mood history |
+| Trigger  | User clicks on the a friend from the follower list |
+| Pre-condition  | Users must have a friend  |
+| Post-condition  | Screen changed to friend's profile page |
+| Basic Flow  | 1. User clicks on a friend <br>2. Screen changed to friend's profile page |
+| Related Use Cases  | 03.04  |  
+<br>
+<br>
+###  06.03   View Friend Profile
+| Name  | View Friend Profile Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow users to view his/her friend's profile along with a list of his/her friend mood history |
+| Trigger  | User clicks on the a friend from the follower list |
+| Pre-condition  | Users must have a friend  |
+| Post-condition  | Screen changed to friend's profile page |
+| Basic Flow  | 1. User clicks on a friend <br>2. Screen changed to friend's profile page |
+| Related Use Cases  | 03.04  |  
 <br>
 <br>
 <a href='#top'>Back to Top</a>
