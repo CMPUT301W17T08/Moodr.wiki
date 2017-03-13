@@ -27,6 +27,8 @@
 * 03.03 Decline  
 * 03.04 View Follower list  
 * 03.05 View Followee list  
+* 03.06 View Stranger list  
+
   
 ### Maps  
 * 04.01 View maps         
@@ -354,6 +356,18 @@
 | Post-condition  | Screen changed to stranger's profile page |
 | Basic Flow  | 1. User clicks on a stranger <br>2. Screen changed to stranger's profile page |
 | Related Use Cases  | 03.06  |  
+<br>
+<br>
+###  07.01   View Side Menu
+| Name  | View Side Menu Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow users to navigate between Home, Find Friend, Request and Near Me page. It also allows user to have the option to log out. |
+| Trigger  | User clicks on the dashes icon on the top left corner of the screen.  |
+| Pre-condition  | Must be logged in  |
+| Post-condition  | The side menu appears on the left of the screen |
+| Basic Flow  | 1. User clicks on the dashes icon <br>2. Side menu appears on the left |
+| Related Use Cases  | 01.02  |  
 <br>
 <br>
 <a href='#top'>Back to Top</a>
