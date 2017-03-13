@@ -32,7 +32,7 @@ Half-way implemented
 Not implemented
 
 * 02.04 Mood Detail  
-Not implemented
+Fully implemented
 
 
  
