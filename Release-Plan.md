@@ -31,7 +31,7 @@ Half-way implemented
 * 02.04 Mood Filter  
 Not implemented
 
-* 02.04 Mood Detail  
+* 02.05 Mood Detail  
 Fully implemented
 
 
