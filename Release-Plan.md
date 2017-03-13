@@ -1,6 +1,6 @@
 <br>
 ##Version 0.1 Half-way Prototype 
-by 2017-03-13 16:00
+by Monday, 3 April 2017, 4:00 PM (Project part 5 due time)
 
 ### Use Cases Implementation
 
