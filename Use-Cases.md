@@ -70,6 +70,7 @@
 | Exceptions  | User name exists, cannot generate duplicates  |
 | Related Use Cases  | 01.04  |  
 <br>
+
 ###  01.02    Log In
 | Name  | Log In Event|
 | ------------- | ------------- |
@@ -82,6 +83,7 @@
 | Exceptions  | Username not exist, cannot validate  | 
 
 <br>
+
 ###  01.03    Log Out
 | Name  | Log Out Event|
 | ------------- | ------------- |
@@ -122,6 +124,7 @@
 | Exceptions  | Internet connection error  |
 | Related Use Case  | 02.01  |  
 <br>
+
 ###  02.03    Edit Mood
 | Name  | Edit Mood Event|
 | ------------- | ------------- |
@@ -139,6 +142,7 @@
 <br>
 
 <br>
+
 ###  02.04    Mood Filter
 | Name  | Mood Filter Event|
 | ------------- | ------------- |
@@ -156,6 +160,7 @@
 <br>
 
 <br>
+
 ###  02.05    Mood Detail
 | Name  | Mood Detail Event|
 | ------------- | ------------- |
@@ -172,6 +177,7 @@
 <br>
 
 <br>
+
 ###  02.06    Latest Mood
 | Name  | Latest Mood Event |
 | ------------- | ------------- |
@@ -203,6 +209,7 @@
 | Exceptions  | Internet connection error  |
 | Related Use Cases  | 03.02 & 03.03 |  
 <br>
+
 <br>
 
 ###  03.02    Accept
@@ -217,6 +224,7 @@
 | Exceptions  | Internet connection error  |
 | Related Use Cases  |  03.01 |  
 <br>
+
 <br>
 
 ###  03.03    Decline
@@ -231,7 +239,9 @@
 | Exceptions  | Internet connection error  |
 | Related Use Cases  | 03.01  |  
 <br>
+
 <br>
+
 ###  03.04    View follower list
 | Name  | View follower list Event|
 | ------------- | ------------- |
@@ -244,7 +254,9 @@
 | Exceptions  | No follower  |
 | Related Use Cases  | 03.01  |  
 <br>
+
 <br>
+
 ###  03.05    View followee list
 | Name  | View followee list Event|
 | ------------- | ------------- |
@@ -258,6 +270,7 @@
 | Related Use Cases  |  03.01 |  
 <br>
 <br>
+
 ###  03.06    View Stranger list
 | Name  | View Stranger list Event|
 | ------------- | ------------- |
@@ -270,6 +283,7 @@
 | Related Use Cases  |  07.01 |  
 <br>
 <br>
+
 ###  04.01    View Map
 | Name  | View Map Event|
 | ------------- | ------------- |
@@ -283,6 +297,7 @@
 | Related Use Cases  | 04.02 & 04.03  |  
 <br>
 <br>
+
 ###  04.02    Add/Refresh real-time location
 | Name  | Add/Refresh real-time location Event|
 | ------------- | ------------- |
@@ -296,6 +311,7 @@
 | Related Use Cases  | 04.01 & 04.03  |  
 <br>
 <br>
+
 ###  04.03    Edit location
 | Name  | Edit location Event|
 | ------------- | ------------- |
@@ -309,6 +325,7 @@
 | Related Use Cases  |  04.01 & 04.02 |  
 <br>
 <br>
+
 ###  05.01    Offline Mode
 | Name  | Offline behavior Event|
 | ------------- | ------------- |
@@ -322,6 +339,7 @@
 | Related Use Cases  | 01.02  |  
 <br>
 <br>
+
 ###  06.01   View Current User Profile
 | Name  | View Current User Profile Event|
 | ------------- | ------------- |
@@ -334,6 +352,7 @@
 | Related Use Cases  | 07.01  |  
 <br>
 <br>
+
 ###  06.02   View Friend Profile
 | Name  | View Friend Profile Event|
 | ------------- | ------------- |
@@ -346,6 +365,7 @@
 | Related Use Cases  | 03.04  |  
 <br>
 <br>
+
 ###  06.03   View Stranger Profile
 | Name  | View Stranger Profile Event|
 | ------------- | ------------- |
@@ -358,6 +378,7 @@
 | Related Use Cases  | 03.06  |  
 <br>
 <br>
+
 ###  07.01   View Side Menu
 | Name  | View Side Menu Event|
 | ------------- | ------------- |
@@ -370,4 +391,5 @@
 | Related Use Cases  | 01.02  |  
 <br>
 <br>
+
 <a href='#top'>Back to Top</a>
