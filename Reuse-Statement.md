@@ -1,1 +1,18 @@
+### **[Add Mood & Edit Mood]**
+***
+
+**Getting coordinates and outputting to device:**  
+https://www.youtube.com/watch?v=QNb_3QKSmMk
+
+**Placing image onto imageview from gallery:**  
+http://stackoverflow.com/questions/38352148/get-image-from-the-gallery-and-show-in-imageview  
+_License:_ https://opensource.org/licenses/MIT
+
+**Setting word limit:**  
+http://stackoverflow.com/questions/28823898/android-how-to-set-maximum-word-limit-on-edittext  
+_License:_ https://opensource.org/licenses/MIT
+
+
+
+
 
