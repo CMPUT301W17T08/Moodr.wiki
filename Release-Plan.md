@@ -49,13 +49,10 @@ Not implemented
 * 03.03 Decline  
 Not implemented
 
-* 03.04 View Follower list  
+* 03.04 View Friends list  
 Not implemented
 
-* 03.05 View Followee list  
-Not implemented
-
-* 03.06 View Stranger list  
+* 03.05 View Stranger list  
 Not implemented
 
 **Maps**
