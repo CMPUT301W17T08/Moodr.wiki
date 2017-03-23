@@ -12,7 +12,7 @@ _License:_ https://opensource.org/licenses/MIT
 http://stackoverflow.com/questions/28823898/android-how-to-set-maximum-word-limit-on-edittext  
 _License:_ https://opensource.org/licenses/MIT
 
-**EditText accepts only alphanumeric characters**  
+**EditText accepts only alphanumeric characters:**  
 http://stackoverflow.com/questions/23212439/how-to-restrict-the-edittext-to-accept-only-alphanumeric-characters
 
 
