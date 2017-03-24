@@ -15,5 +15,6 @@ _License:_ https://opensource.org/licenses/MIT
 **EditText accepts only alphanumeric characters:**  
 http://stackoverflow.com/questions/23212439/how-to-restrict-the-edittext-to-accept-only-alphanumeric-characters
 
-
+**Sort a list of object by date**
+http://stackoverflow.com/questions/5207029/how-to-sort-a-list-of-objects-by-their-date-java-collections-listobject
 
