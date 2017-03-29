@@ -23,3 +23,6 @@ http://www.javapractices.com/topic/TopicAction.do?Id=56
 
 **Checking Active Internet Connection** 
 http://www.slashcoding.com/check-active-internet-connection-in-android-app/
+
+**Setting up searchView in the actionbar**
+http://www.viralandroid.com/2016/03/implementing-searchview-in-android-actionbar.html
