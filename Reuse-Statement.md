@@ -12,6 +12,9 @@ _License:_ https://opensource.org/licenses/MIT
 http://stackoverflow.com/questions/28823898/android-how-to-set-maximum-word-limit-on-edittext  
 _License:_ https://opensource.org/licenses/MIT
 
+**Display alert box for errors:**
+http://stackoverflow.com/questions/2115758/how-do-i-display-an-alert-dialog-on-android
+
 **EditText accepts only alphanumeric characters:**  
 http://stackoverflow.com/questions/23212439/how-to-restrict-the-edittext-to-accept-only-alphanumeric-characters
 
