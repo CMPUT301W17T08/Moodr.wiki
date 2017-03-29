@@ -18,3 +18,8 @@ http://stackoverflow.com/questions/23212439/how-to-restrict-the-edittext-to-acce
 **Sort a list of object by date:**  
 http://stackoverflow.com/questions/5207029/how-to-sort-a-list-of-objects-by-their-date-java-collections-listobject
 
+**Using UUID in Java**  
+http://www.javapractices.com/topic/TopicAction.do?Id=56
+
+**Checking Active Internet Connection** 
+http://www.slashcoding.com/check-active-internet-connection-in-android-app/
