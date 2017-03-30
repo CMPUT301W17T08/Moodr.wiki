@@ -32,3 +32,12 @@ http://www.viralandroid.com/2016/03/implementing-searchview-in-android-actionbar
 
 **Navigation Drawer - MaterialDrawer:**
 https://github.com/mikepenz/MaterialDrawer
+
+**Get latest values for each group with an Elasticsearch query**  
+http://stackoverflow.com/questions/29016271/how-to-get-latest-values-for-each-group-with-an-elasticsearch-query
+
+**Elasticsearch index mapping**  
+http://stackoverflow.com/questions/16113439/elasticsearch-geo-distance-filter-with-multiple-locations-in-array-possible
+
+**Elasticsearch geo_distance tutorial**  
+https://www.youtube.com/watch?v=1HYY78nQyrM
