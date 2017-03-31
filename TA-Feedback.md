@@ -13,8 +13,6 @@ For the UI and Storyboard add descriptions of what is going on in the pages and 
 
 March 30th:
 
-Make complier JavaDoc for part4.
-
-Tests should running without crashing.
+Make sure tests running without crashing.
 
 WOW factor: ???
