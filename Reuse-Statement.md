@@ -44,3 +44,7 @@ https://www.youtube.com/watch?v=1HYY78nQyrM
 
 **Elastic Search filter with aggregate like Max or Min**  
 http://stackoverflow.com/questions/29175655/elastic-search-filter-with-aggregate-like-max-or-min
+
+**Jest Android Jar » 2.4.0**  
+https://mvnrepository.com/artifact/io.searchbox/jest-droid/2.4.0  
+_License:_ The Apache Software License, Version 2.0	http://www.apache.org/licenses/LICENSE-2.0.txt
