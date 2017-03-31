@@ -41,3 +41,6 @@ http://stackoverflow.com/questions/16113439/elasticsearch-geo-distance-filter-wi
 
 **Elasticsearch geo_distance tutorial**  
 https://www.youtube.com/watch?v=1HYY78nQyrM
+
+**Elastic Search filter with aggregate like Max or Min**  
+http://stackoverflow.com/questions/29175655/elastic-search-filter-with-aggregate-like-max-or-min
