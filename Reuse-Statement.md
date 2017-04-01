@@ -51,3 +51,6 @@ _License:_ The Apache Software License, Version 2.0	http://www.apache.org/licens
 
 **Date & Time picker**  
 https://www.youtube.com/watch?v=a_Ap6T4RlYU
+
+**Implementing Search Bar on Action Bar**  
+http://www.viralandroid.com/2016/03/implementing-searchview-in-android-actionbar.html
