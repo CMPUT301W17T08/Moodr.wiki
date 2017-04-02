@@ -17,6 +17,7 @@
 * 02.04 Mood Filter  
 * 02.05 Mood Detail  
 * 02.06 Latest Moods
+* 02.07 Share Story
 
  
   
@@ -189,6 +190,23 @@
 | Basic Flow  | 1. User click on the Latest button <br>2. System changes to the Latest screen and a list of mood is shown  |
 | Exceptions  | Internet connection error  |
 | Related Use Cases  | 07.01  | 
+
+  
+
+<br>
+<br>
+
+###  02.07    Share Story
+| Name  | Share Story Event |
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Combine a list of user's mood into a group as "story" and share with friend(s)  |
+| Trigger  | Click on Square Icon on the top bar of my profile page   |
+| Pre-condition  | Successfully login  |
+| Post-condition  | Story is sent and the receiver would get a notification  |
+| Basic Flow  | 1. User clicks on the story button <br>2. App shows a pop-up window prompt user to enter the name of story <br>3. User enter the name then click "save" button <br>4. App shows a list of user's previous mood with check box to prompt user to select <br>5. User selects one or more moods then clicks finish <br>6. App shows a pop-up window prompt user to select receiver(s) <br>7. User selects receiver(s) then clicks "send" <br>8. Apps display a notification to the user with "story sent" message and the receiver(s) would get a notification of receiving new story  |
+| Exceptions  | Internet connection error  |
+| Related Use Cases  | 02.01 & 03.04  | 
 
   
 
