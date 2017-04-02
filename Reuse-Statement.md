@@ -54,3 +54,6 @@ https://www.youtube.com/watch?v=a_Ap6T4RlYU
 
 **Implementing Search Bar on Action Bar**  
 http://www.viralandroid.com/2016/03/implementing-searchview-in-android-actionbar.html
+
+**Non-scroll listview**
+http://stackoverflow.com/questions/18813296/non-scrollable-listview-inside-scrollview
