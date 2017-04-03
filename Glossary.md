@@ -1,4 +1,4 @@
-<br>
+
 **Special Terminology**
 
 | Name | Definition | 
