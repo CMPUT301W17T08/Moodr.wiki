@@ -15,4 +15,4 @@ March 30th:
 
 Make sure tests running without crashing.
 
-WOW factor: ???
+WOW factor
