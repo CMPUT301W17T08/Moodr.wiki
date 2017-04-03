@@ -31,9 +31,11 @@
 
   
 ### Maps  
-* 04.01 View maps         
-* 04.02 Add/Refresh real-time location    
-* 04.03 Edit location  
+* 04.01 View maps   
+* 04.02 View Latest maps 
+* 04.03 View Profile maps     
+* 04.04 Add/Refresh real-time location    
+* 04.05 Edit location  
  
 ### Offline Mode  
 * 05.01 Offline behavior
@@ -300,9 +302,41 @@
 | Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
 | Related Use Cases  | 04.02 & 04.03  |  
 <br>
+
 <br>
 
-###  04.02    Add/Refresh real-time location
+###  04.02    View Latest Map
+| Name  | View Latest Map Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to see the mood of your latest page on map |
+| Trigger  | Click on the map button on the latest page |
+| Pre-condition  | ???  |
+| Post-condition  | Map shows up |
+| Basic Flow  | 1. User presses "map view" button<br>2. User is shown map with your friends'latest moods  |
+| Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
+| Related Use Cases  | 04.04 & 04.05  |  
+<br>
+
+<br>
+
+###  04.03    View Profile Map
+| Name  | View Profile Map Event|
+| ------------- | ------------- |
+| Primary Actor  | User  |
+| Goal  | Allow user to see the moods in profile page on map  |
+| Trigger  | Click on the map button on the Home page |
+| Pre-condition  | ???  |
+| Post-condition  | Map shows up |
+| Basic Flow  | 1. User presses "map view" button<br>2. User is shown map the moods on your profile page  |
+| Exceptions  | 1.GPS signal not found <br> 2.Internet connection error |
+| Related Use Cases  | 04.04 & 04.05  |  
+<br>
+
+
+<br>
+
+###  04.04    Add/Refresh real-time location
 | Name  | Add/Refresh real-time location Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
@@ -316,7 +350,7 @@
 <br>
 <br>
 
-###  04.03    Edit location
+###  04.05    Edit location
 | Name  | Edit location Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
