@@ -1,5 +1,5 @@
 <br>
-**Special Terminology**    
+**Special Terminology**
 
 | Name | Definition | 
 | ------------- | ------------- | 
