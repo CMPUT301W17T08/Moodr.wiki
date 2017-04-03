@@ -36,3 +36,13 @@
 * Decline
 * View friend list
 * View stranger
+
+
+
+
+***
+### Part 4
+* View Map
+* Add/Refresh real-time location
+* Edit location
+* Offline mode
