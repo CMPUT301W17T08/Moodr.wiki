@@ -16,3 +16,23 @@
 * Edit Mood(*)
 * View Profile
 * Side Menu
+
+***
+
+
+
+### Part 2
+* Sign in
+* Sign out
+* Filter
+
+
+***
+
+
+### Part 3
+* Follow
+* Accept
+* Decline
+* View friend list
+* View stranger
