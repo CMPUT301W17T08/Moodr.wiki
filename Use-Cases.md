@@ -223,7 +223,7 @@
 | Pre-condition  | Must be on a user profile page |
 | Post-condition  | Request sent to selected user |
 | Basic Flow  | 1. User goes to another user's profile page<br>2. User clicks the follow button<br>3. User must wait until followed user accepts follow request<br>4. After accepted, user now receives followed user's moods  |
-| Exceptions  | Internet connection error  |
+| Exceptions  | 1. Internet connection error<br> 2. ElasticSearch server Error  |
 | Related Use Cases  | 03.02 & 03.03 |  
 <br>
 
@@ -238,7 +238,7 @@
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | Sender successfully follow receiver |
 | Basic Flow  | 1. Another user requests to follow<br> 2. After accepting, following user receives user's mood updates  |
-| Exceptions  | Internet connection error  |
+| Exceptions  | 1. Internet connection error<br> 2. ElasticSearch Server error |
 | Related Use Cases  |  03.01 |  
 <br>
 
@@ -253,7 +253,7 @@
 | Pre-condition  | Must receive request from other user  |
 | Post-condition  | None |
 | Basic Flow  | 1. Another user requests to follow<br>2. After declining, nothing happens, user who tried to follow does not receive user's moods.
-| Exceptions  | Internet connection error  |
+| Exceptions  | 1. Internet connection error<br> 2. ElasticSearch server error  |
 | Related Use Cases  | 03.01  |  
 <br>
 
