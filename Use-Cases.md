@@ -27,7 +27,7 @@
 * 03.02 Accept  
 * 03.03 Decline  
 * 03.04 View friends list  
-* 03.06 View Stranger list  
+* 03.05 View Stranger list  
 
   
 ### Maps  
@@ -274,7 +274,7 @@
 
 <br>
 
-###  03.06    View Stranger
+###  03.05    View Stranger
 | Name  | View Stranger Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
