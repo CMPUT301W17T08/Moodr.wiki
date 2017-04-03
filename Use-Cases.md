@@ -21,13 +21,12 @@
 
  
   
-### Follower and Followee    
+### Friends    
 
 * 03.01 Follow  
 * 03.02 Accept  
 * 03.03 Decline  
-* 03.04 View Follower list  
-* 03.05 View Followee list  
+* 03.04 View friends list  
 * 03.06 View Stranger list  
 
   
@@ -260,44 +259,31 @@
 
 <br>
 
-###  03.04    View follower list
-| Name  | View follower list Event|
+###  03.04    View friends list
+| Name  | View friends list Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal  | Allow user to view their follower |
-| Trigger  | Click on the follower button on the profile page |
+| Goal  | Allow user to view their friends |
+| Trigger  | Click on the friends button on the side menu |
 | Pre-condition  | None  |
-| Post-condition  | Follower list shows up |
-| Basic Flow  | 1. User presses follower button on main page<br>2. User can view list of all followers  |
-| Exceptions  | No follower  |
+| Post-condition  | Friends list shows up |
+| Basic Flow  | 1. User presses friends button on side menu<br>2. User can view list of all friends  |
+| Exceptions  | No friend  |
 | Related Use Cases  | 03.01  |  
 <br>
 
 <br>
 
-###  03.05    View followee list
-| Name  | View followee list Event|
+###  03.06    View Stranger
+| Name  | View Stranger Event|
 | ------------- | ------------- |
 | Primary Actor  | User  |
-| Goal  | Allow user to view their followee |
-| Trigger  | Click on the followee button on the profile page |
-| Pre-condition  | None  |
-| Post-condition  | Followee list shows up |
-| Basic Flow  | 1. User presses followee button on main page<br>2. User can view list of all followee |
-| Exceptions  | No followee  |
-| Related Use Cases  |  03.01 |  
-<br>
-<br>
-
-###  03.06    View Stranger list
-| Name  | View Stranger list Event|
-| ------------- | ------------- |
-| Primary Actor  | User  |
-| Goal  | Allow user to search for a stranger by name and view a list of strangers that matches the search term |
+| Goal  | Allow user to search for a stranger by name that matches the search term |
 | Trigger  | Enter a search term |
 | Pre-condition  | Must be on the find friend page and have a search term  |
-| Post-condition  | Display a list of strangers that matches the search term |
+| Post-condition  | Display stranger that matches the search term |
 | Basic Flow  | 1. User enters a search term<br>2. User can view a list strangers that matches the search term |
+| Exceptions  | No Internet connection  |
 | Related Use Cases  |  07.01 |  
 <br>
 <br>
