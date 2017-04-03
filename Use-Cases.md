@@ -17,7 +17,7 @@
 * 02.04 Mood Filter  
 * 02.05 Mood Detail  
 * 02.06 Latest Moods
-* 02.07 Share Story
+* 02.07 Share Story(WOW factor)
 
  
   
