@@ -1,6 +1,6 @@
 ***
 
-### User Functions Availability
+### Functions Availability
 
 ***
 
