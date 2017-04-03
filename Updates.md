@@ -1,5 +1,20 @@
 ***
 
+### By April 03, 2017
+***
+* Bug fixed
+* Demo video done
+* JavaDoc completed
+* App function fully implemented
+<br>
+
+
+
+
+
+
+***
+
 ### By March 31, 2017
 ***
 **Maps**
